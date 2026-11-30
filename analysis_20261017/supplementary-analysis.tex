@@ -1,0 +1,223 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgtermes,tgheros,CJKutf8,amsmath,amssymb,booktabs,tabularx,longtable,multirow,graphicx,xcolor,array,url,microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\renewcommand{\ttdefault}{lmtt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\jp}[1]{\begin{CJK}{UTF8}{min}\upshape#1\end{CJK}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\setlength{\tabcolsep}{4pt}
+\begin{document}
+\begin{center}\Large\textbf{Supplementary Analysis}\\[6pt]
+\large Data-Efficient Japanese Simplification:\\Controlled Selection and Cross-Domain Evaluation\end{center}
+
+
+\section{Data Preparation and Training Details}
+\label{app:training}
+
+\paragraph{Group construction.}
+JADOS segments retain a single source owner and its distinct references. The official article-level train, validation, and test assignment is inherited before overlap removal. A source group is the selection unit; its references become separate supervised rows. JADOS's 425 test groups have 578 references in total. For corpus SARI, a single-reference group repeats its existing reference to a common width of two; no empty reference is added. MATCHA's 11,000 rows each have one reference.
+
+\paragraph{Matched strata.}
+Source length and mean compression use NFKC-normalized strings with whitespace removed. Source-length quartile boundaries are 40, 58, and 81 characters. Mean reference/source-ratio boundaries are 0.520672, 0.735294, and 0.962963. Boundary values go into the higher bin. These two quartile bins are crossed with the source group's reference count. Within every stratum, one \texttt{random.Random(42)} stream samples sorted source IDs without replacement to match the exact Joint quota. The sampled rows return to the original training-file order. Overlap with Joint is allowed; the saved control shares 1,191 groups with it. Joint contains 815 source articles and Matched 841, compared with 986 in Full.
+
+\paragraph{Joint features.}
+LaBSE encodes the 7,858 distinct training source/reference strings with its official 768-dimensional embedding pipeline. The maximum sequence length is 256 tokens; two strings exceed that limit and are truncated. Embeddings are L2 normalized. Pair BLEU uses \texttt{SacreBLEU 2.5.1}, \texttt{tokenize=none}, mixed case, exponential smoothing, and effective n-gram order after shared Japanese surface tokenization. Group cosine, BLEU, and Joint values separately average the pair-level values over references. Ties in selection are resolved by source ID.
+
+\paragraph{Prompt.}
+The plain instruction is shared by all conditions:
+\begin{quote}
+\small \jp{次の日本語を、意味を変えずにやさしい日本語に書き換えてください。書き換えた文だけを出力してください。}\\
+\jp{原文}:\\
+\emph{[source text]}
+\end{quote}
+Its English gloss is: ``Rewrite the following Japanese in easy Japanese without changing the meaning. Output only the rewritten text. Original: [source text].'' No reference-derived controls are supplied at inference.
+
+\paragraph{Optimization and checkpoints.}
+The shared Qwen model revision is \path{989aa7980e4cf806f80c7}\allowbreak\texttt{fef2b1adb7bc71aa306}. LoRA adapts the attention and feed-forward projections with rank 8 and alpha 16, yielding 9,232,384 trainable parameters. The AdamW learning rate is $2\times10^{-4}$, gradient clipping is 1.0, gradient accumulation is one, and gradient checkpointing is enabled. Batch size is 16 and maximum prompt-plus-answer length is 1,024 tokens. No source/reference training row is excluded for exceeding this limit. Epochs are complete passes, including the final short batch. The prompt tokens are masked from the loss; the answer includes EOS. Development loss pools answer-token negative log-likelihood over all 542 validation rows, rather than averaging batch losses equally.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Condition & Epoch 1 NLL & Epoch 2 & Epoch 3\\
+\midrule
+Full & 0.4793 & 0.4863 & 0.5216\\
+Random & 0.5034 & 0.5110 & 0.5524\\
+Matched & 0.5209 & 0.5303 & 0.5676\\
+Joint & 0.5161 & 0.5234 & 0.5671\\
+\bottomrule
+\end{tabular}
+\caption{Answer-token-weighted validation NLL after each complete epoch. Every condition selects epoch 1. The held-out study uses these selected adapters.}
+\label{tab:nll}
+\end{table}
+
+\paragraph{Executed budget and validation behavior.}
+Full uses 282 optimizer updates per epoch, Random 142, and Matched/Joint 136. Three epochs therefore execute 846, 426, and 408 updates, respectively. The selected epoch-1 models have completed one third of those updates. Full, Random, Matched, and Joint use 155,137, 78,856, 67,003, and 67,173 answer tokens per epoch. Their validation SARI scores are 53.8234, 53.9048, 55.1613, and 57.2376, respectively. These validation results inform the study design; checkpoint choice itself uses NLL. Table~\ref{tab:dev} gives the corresponding operation metrics.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+System & SARI & ADD & KEEP & DELETE-F1 & chrF & Length ratio\\
+\midrule
+Full SFT & 53.8234 & 36.7291 & 70.1774 & 54.5637 & 71.5432 & 0.8763\\
+Random half & 53.9048 & 37.3058 & 70.0523 & 54.3563 & 71.5952 & 0.8696\\
+Matched & 55.1613 & 36.4304 & 68.7689 & 60.2846 & 67.7329 & 0.8011\\
+Joint half & 57.2376 & 36.3455 & 68.5639 & 66.8033 & 64.3759 & 0.7441\\
+\bottomrule
+\end{tabular}
+\caption{JADOS validation results, 401 source groups from 119 articles.}
+\label{tab:dev}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Domain & Fixed control & SARI & ADD & KEEP & DELETE-F1 & chrF & Copy (\%)\\
+\midrule
+JADOS & Identity & 21.338 & 0.000 & 64.013 & 0.000 & 69.115 & 100.000\\
+& Copy + politeness & 28.797 & 14.993 & 64.804 & 6.593 & 70.798 & 65.176\\
+MATCHA & Identity & 23.038 & 0.000 & 69.115 & 0.000 & 50.404 & 100.000\\
+& Copy + politeness & 23.123 & 0.013 & 69.077 & 0.279 & 50.354 & 96.791\\
+\bottomrule
+\end{tabular}
+\caption{Fixed diagnostics use the same full denominators as trained systems. Identity has length ratio 1.000; Copy + politeness has 1.004 on JADOS and 1.002 on MATCHA. Neither generates an empty output.}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrr}
+\toprule
+Domain & System & $p_{25}$ & $p_{50}$ & $p_{75}$\\
+\midrule
+JADOS & Full & 0.725 & 0.978 & 1.034\\
+& Random & 0.727 & 0.976 & 1.035\\
+& Matched & 0.600 & 0.839 & 1.027\\
+& Joint & 0.529 & 0.735 & 0.989\\
+MATCHA & Full & 1.000 & 1.000 & 1.032\\
+& Random & 0.971 & 1.000 & 1.000\\
+& Matched & 0.875 & 1.000 & 1.000\\
+& Joint & 0.793 & 1.000 & 1.026\\
+\bottomrule
+\end{tabular}
+\caption{Normalized output/source character-length ratio quartiles, including every output.}
+\label{tab:quartiles}
+\end{table}
+
+\section{Output Diagnostics and Fixed Controls}
+\label{app:diagnostics}
+
+
+
+Copy + politeness changes only fixed sentence-ending patterns. It provides a fixed diagnostic for the improvement obtained beyond minimal register changes. One MATCHA source begins with a full-width space removed by shared output stripping, so raw identity is 10,999/11,000 while normalized identity is 100\%. Table~\ref{tab:quartiles} reports output-length quartiles for all trained-system outputs.
+
+
+
+\section{Human Rubric and Additional Diagnostics}
+\label{app:human}
+
+\paragraph{Sampling.}
+JADOS sampling uniformly selects 30 sorted article groups with \path{random.Random(20260925)}, then uniformly selects one sorted eligible source ID per article. MATCHA sampling selects 30 sorted normalized-source groups with \path{random.Random(20260926)}; within a group, the earliest numeric row ID is retained. Sampling uses source IDs, group IDs, and source text. It does not use system output, reference quality, or automatic scores.
+
+\paragraph{Rubric anchors.}
+A=2 denotes supported claims with preserved subject, relations, time, condition, negation, attribution, and certainty; A=1 denotes a limited meaning shift or unsupported addition; A=0 denotes a changed central assertion. B=2 retains the central explanation while allowing omission of noncentral details; B=1 loses an important supporting condition or relation; B=0 loses the central content. D=2 clearly reduces understanding burden through simpler words, reorganized modifiers, useful splitting, or removal of unnecessary complexity; D=1 gives a small or partial improvement; D=0 gives no substantive improvement or increases difficulty. C ranges from 1 (major content is difficult to follow) to 5 (easy to follow on a first reading). E ranges from 1 (severely broken language) to 5 (natural grammar and word combinations). The axes are scored separately to distinguish simplification, source support, and content sufficiency.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lllrrrr}
+\toprule
+Domain & Joint minus & Axis & Expert 1 & Expert 2 & Expert 3 & Expert 4\\
+\midrule
+JADOS & Matched & D & 0.000 & +0.233 & +0.300 & +0.400\\
+& Matched & B & $-$0.067 & +0.067 & $-$0.067 & +0.067\\
+& Full & D & +0.300 & +0.600 & +0.633 & +0.733\\
+& Full & B & $-$0.333 & $-$0.033 & $-$0.267 & $-$0.100\\
+MATCHA & Matched & D & +0.033 & +0.167 & +0.133 & +0.133\\
+& Matched & B & 0.000 & +0.067 & $-$0.033 & +0.033\\
+& Full & D & +0.067 & +0.233 & +0.233 & +0.300\\
+& Full & B & $-$0.067 & +0.033 & $-$0.067 & +0.033\\
+\bottomrule
+\end{tabular}
+\caption{Per-expert paired differences, averaged over all 30 source groups in each domain.}
+\label{tab:per-expert}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrr}
+\toprule
+Domain & System & D counts: 0/1/2 & B counts: 0/1/2 & C counts: 1/2/3/4/5\\
+\midrule
+JADOS & Full & 89/18/13 & 2/13/105 & 0/18/28/46/28\\
+& Matched & 67/22/31 & 9/21/90 & 0/18/24/49/29\\
+& Joint & 44/40/36 & 0/39/81 & 0/6/28/45/41\\
+MATCHA & Full & 92/24/4 & 8/7/105 & 0/1/3/10/106\\
+& Matched & 85/27/8 & 8/11/101 & 0/2/7/7/104\\
+& Joint & 74/35/11 & 4/17/99 & 0/1/5/8/106\\
+\bottomrule
+\end{tabular}
+\caption{Pooled rating distributions for focal dimensions and readability. Each axis/system/domain row totals 120 raw ratings.}
+\label{tab:rating-distributions}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Expert pair & A exact / $\kappa$ & B exact / $\kappa$ & C exact / $\kappa$ & D exact / $\kappa$ & E exact / $\kappa$\\
+\midrule
+1--2 & 0.867 / 0.645 & 0.750 / 0.456 & 0.822 / 0.814 & 0.678 / 0.452 & 0.872 / 0.765\\
+1--3 & 0.906 / 0.781 & 0.856 / 0.705 & 0.783 / 0.738 & 0.650 / 0.403 & 0.867 / 0.628\\
+1--4 & 0.906 / 0.781 & 0.783 / 0.536 & 0.767 / 0.713 & 0.617 / 0.330 & 0.844 / 0.560\\
+2--3 & 0.861 / 0.595 & 0.872 / 0.625 & 0.694 / 0.673 & 0.856 / 0.778 & 0.878 / 0.644\\
+2--4 & 0.861 / 0.595 & 0.933 / 0.764 & 0.700 / 0.684 & 0.783 / 0.707 & 0.878 / 0.661\\
+3--4 & 1.000 / 1.000 & 0.928 / 0.799 & 0.972 / 0.969 & 0.878 / 0.853 & 0.950 / 0.884\\
+\bottomrule
+\end{tabular}
+\caption{Pairwise exact rating agreement and linear-weighted Cohen's $\kappa$ over the same 180 outputs.}
+\label{tab:agreement}
+\end{table}
+
+
+
+
+
+\paragraph{Changed-output diagnostic.}
+Against Matched, Joint changes 17/30 JADOS outputs and 12/30 MATCHA outputs. The changed-output D means are +0.412 and +0.292, with source-group win/tie/loss counts 13/1/3 and 5/7/0. The B means are 0.000 and +0.042, with counts 3/6/8 and 2/7/3. Against Full, 21/30 JADOS and 13/30 MATCHA outputs change. Their D means are +0.810 and +0.481; B means are $-$0.262 and $-$0.038. All 30 source groups stay in each domain's main estimate and interval; the changed-output subset localizes the observed text changes.
+
+\section{Metric Settings and Evidence Records}
+\label{app:metrics}
+
+\paragraph{SARI tokenization and aggregation.}
+The saved metric signature is \texttt{EASSE-corpus}, revision \path{6a4352ec299ed03fda8ee45445ca43d9c7673e89}, deletion F1, with \texttt{fugashi 1.5.2} and \texttt{unidic-lite 1.0.8}. NFKC normalization and collapsed whitespace precede extraction of Japanese surface forms; punctuation and case are retained. The externally tokenized strings enter the metric with tokenizer set to none. ADD uses n-gram set differences; KEEP and DELETE use the reference-weighted count operations of the EASSE implementation. The reported operation components and SARI are corpus scores on a 0--100 scale.
+
+\paragraph{chrF and text diagnostics.}
+The corpus chrF configuration is \texttt{SacreBLEU 2.5.1}, character order six, word order zero, beta two, mixed case, and ignored whitespace, without epsilon smoothing. chrF uses the stored Japanese strings and all available references rather than the SARI tokenized strings. Normalized copying and character-length ratios use NFKC with whitespace removed. Raw exact copying is also retained in the evaluation records. Generation-limit rates use saved generation metadata; every generated row remains in the score denominator.
+
+\paragraph{Data and feature records.}
+The resource construction is recorded in \path{data/processed/p04/preparation.json}. The supervised partitions are \path{data/processed/p04/segments/train.jsonl}, \path{valid.jsonl}, and \path{test.jsonl} under that directory; the external set is \path{data/processed/p04/matcha/test.jsonl}. Joint pair and group features are stored in \path{runs/p04/selection/pair-features.jsonl} and \path{runs/p04/selection/group-features.jsonl}. The matched-control boundaries, quotas, selected groups, and overlap are retained in \path{runs/p04/lengthmatch-selection/manifest.json} and its group-feature records.
+
+\paragraph{Training, predictions, and scores.}
+The four seed-42 configurations are \path{configs/p04-sft-s42.json}, \path{configs/p04-selection-random-s42.json}, \path{configs/p04-selection-lengthmatch-s42.json}, and \path{configs/p04-selection-joint-s42.json}. Their training receipts record reference coverage, answer tokens, optimizer updates, all three epoch losses, and the selected epoch-1 adapters. Frozen predictions reside under \path{runs/p04/final/jados/} and \path{runs/p04/final/matcha/}, with method files \texttt{plain}, \texttt{random}, \texttt{lengthmatch}, and \texttt{joint}. Evaluation summaries, metric signatures, and per-row records are under \path{runs/p04/final/evaluation/}. The article/source-group pairing and resampling counts are stored alongside the contrasts.
+
+\paragraph{Expert records.}
+The four-expert synthesis is retained in \path{runs/p04/final-human/four-expert-20260926/summary.json}. Its raw independent rating inputs are \path{runs/p04/final-human/expert-confirmed-20260926/normalized-records.jsonl} and \path{runs/p04/final-human/additional-v2-20260926/normalized-additional-records.jsonl}. Source IDs, blinded output IDs, and method mapping allow the rated texts to be linked to the frozen predictions. The source-only sampling manifest and anonymous evaluator codes are preserved with the assessment package.
+
+
+
+Online Resource 1, publicly hosted at \url{https://github.com/avalanchezy/japanese-simplification-selection}, provides the implementation, source retrieval and preprocessing scripts, seed-42 configurations, selection manifests and features, frozen predictions, Japanese expert rating rubric (\path{docs/expert-rating-rubric-ja.md}), anonymized expert assessments, sampling records, and analysis code. It also includes the full example texts, source identifiers, references, and expert scores.
+
+\end{document}

@@ -1,0 +1,329 @@
+{
+  "automatic_path": "runs/p04/final/evaluation/summary.json",
+  "human_path": "runs/p04/final-human/four-expert-20260926/summary.json",
+  "automatic": {
+    "jados": {
+      "n_rows": 425,
+      "n_groups": 123,
+      "group_unit": "article",
+      "comparisons": {
+        "joint_minus_plain": {
+          "n_pairs": 425,
+          "n_groups": 123,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 2.2527209511163164,
+            "ci95": [
+              0.518432527714557,
+              4.088366055983364
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -8.218438142043965,
+            "ci95": [
+              -9.999552560358572,
+              -6.6342699230242035
+            ]
+          }
+        },
+        "joint_minus_lengthmatch": {
+          "n_pairs": 425,
+          "n_groups": 123,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 0.29056445504268424,
+            "ci95": [
+              -1.1795235045482086,
+              1.7609074942197096
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -5.016702452749001,
+            "ci95": [
+              -6.543376955628192,
+              -3.5533286316148724
+            ]
+          }
+        },
+        "joint_minus_random": {
+          "n_pairs": 425,
+          "n_groups": 123,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 2.344889025698947,
+            "ci95": [
+              0.7271498719426013,
+              4.123030956176176
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -8.14649803747605,
+            "ci95": [
+              -10.050962842511035,
+              -6.426793756731584
+            ]
+          }
+        }
+      }
+    },
+    "matcha": {
+      "n_rows": 11000,
+      "n_groups": 10869,
+      "group_unit": "exact normalized source",
+      "comparisons": {
+        "joint_minus_plain": {
+          "n_pairs": 11000,
+          "n_groups": 10869,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 5.2129459418835715,
+            "ci95": [
+              4.933612681771854,
+              5.496661182295923
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -5.197437232869355,
+            "ci95": [
+              -5.468004583456657,
+              -4.925607211346326
+            ]
+          }
+        },
+        "joint_minus_lengthmatch": {
+          "n_pairs": 11000,
+          "n_groups": 10869,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 2.441888355724455,
+            "ci95": [
+              2.2006899615968343,
+              2.6747745576205504
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -2.8299844655761817,
+            "ci95": [
+              -3.0552929528050443,
+              -2.5941404771237586
+            ]
+          }
+        },
+        "joint_minus_random": {
+          "n_pairs": 11000,
+          "n_groups": 10869,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 5.389675480548416,
+            "ci95": [
+              5.119887445441547,
+              5.664116064361879
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -5.854248015636813,
+            "ci95": [
+              -6.104810325607764,
+              -5.586868864506007
+            ]
+          }
+        }
+      }
+    }
+  },
+  "human_effects": {
+    "jados": {
+      "lengthmatch": {
+        "A": {
+          "n_source_groups": 30,
+          "delta": 0.0,
+          "ci95": [
+            -0.14166666666666666,
+            0.18333333333333332
+          ]
+        },
+        "B": {
+          "n_source_groups": 30,
+          "delta": 0.0,
+          "ci95": [
+            -0.191875,
+            0.23333333333333334
+          ]
+        },
+        "C": {
+          "n_source_groups": 30,
+          "delta": 0.26666666666666666,
+          "ci95": [
+            0.08333333333333333,
+            0.475
+          ]
+        },
+        "D": {
+          "n_source_groups": 30,
+          "delta": 0.23333333333333334,
+          "ci95": [
+            -0.008333333333333333,
+            0.4666666666666667
+          ]
+        },
+        "E": {
+          "n_source_groups": 30,
+          "delta": 0.125,
+          "ci95": [
+            -0.125,
+            0.425
+          ]
+        }
+      },
+      "plain": {
+        "A": {
+          "n_source_groups": 30,
+          "delta": -0.14166666666666666,
+          "ci95": [
+            -0.3416666666666667,
+            0.041666666666666664
+          ]
+        },
+        "B": {
+          "n_source_groups": 30,
+          "delta": -0.18333333333333332,
+          "ci95": [
+            -0.35,
+            -0.025
+          ]
+        },
+        "C": {
+          "n_source_groups": 30,
+          "delta": 0.30833333333333335,
+          "ci95": [
+            0.075,
+            0.5502083333333322
+          ]
+        },
+        "D": {
+          "n_source_groups": 30,
+          "delta": 0.5666666666666667,
+          "ci95": [
+            0.36666666666666664,
+            0.8
+          ]
+        },
+        "E": {
+          "n_source_groups": 30,
+          "delta": 0.016666666666666666,
+          "ci95": [
+            -0.2916666666666667,
+            0.31666666666666665
+          ]
+        }
+      }
+    },
+    "matcha": {
+      "lengthmatch": {
+        "A": {
+          "n_source_groups": 30,
+          "delta": -0.025,
+          "ci95": [
+            -0.16687499999999997,
+            0.15833333333333333
+          ]
+        },
+        "B": {
+          "n_source_groups": 30,
+          "delta": 0.016666666666666666,
+          "ci95": [
+            -0.10833333333333334,
+            0.18333333333333332
+          ]
+        },
+        "C": {
+          "n_source_groups": 30,
+          "delta": 0.05,
+          "ci95": [
+            -0.03333333333333333,
+            0.2
+          ]
+        },
+        "D": {
+          "n_source_groups": 30,
+          "delta": 0.11666666666666667,
+          "ci95": [
+            0.03333333333333333,
+            0.23333333333333334
+          ]
+        },
+        "E": {
+          "n_source_groups": 30,
+          "delta": -0.008333333333333333,
+          "ci95": [
+            -0.18333333333333332,
+            0.225
+          ]
+        }
+      },
+      "plain": {
+        "A": {
+          "n_source_groups": 30,
+          "delta": -0.03333333333333333,
+          "ci95": [
+            -0.18333333333333332,
+            0.15
+          ]
+        },
+        "B": {
+          "n_source_groups": 30,
+          "delta": -0.016666666666666666,
+          "ci95": [
+            -0.14166666666666666,
+            0.15
+          ]
+        },
+        "C": {
+          "n_source_groups": 30,
+          "delta": -0.016666666666666666,
+          "ci95": [
+            -0.11666666666666667,
+            0.06666666666666667
+          ]
+        },
+        "D": {
+          "n_source_groups": 30,
+          "delta": 0.20833333333333334,
+          "ci95": [
+            0.075,
+            0.375
+          ]
+        },
+        "E": {
+          "n_source_groups": 30,
+          "delta": -0.1,
+          "ci95": [
+            -0.225,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "human_source_groups_per_domain": 30,
+  "raters": [
+    "R01",
+    "R02",
+    "R03",
+    "R04"
+  ],
+  "rating_records": 720,
+  "anonymous_outputs": 180
+}

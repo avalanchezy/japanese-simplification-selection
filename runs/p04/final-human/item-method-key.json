@@ -1,0 +1,1622 @@
+[
+  {
+    "record_id": "F036",
+    "domain": "jados",
+    "source_id": "jados:ネリー・ブライ:s4",
+    "group_id": "jados:ネリー・ブライ",
+    "source": "1889年から1890年にかけて、ジュール・ヴェルヌの『八十日間世界一周』をモデルとする世界一周企画のリポーターとして世界を巡った。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F164",
+    "domain": "jados",
+    "source_id": "jados:ネリー・ブライ:s4",
+    "group_id": "jados:ネリー・ブライ",
+    "source": "1889年から1890年にかけて、ジュール・ヴェルヌの『八十日間世界一周』をモデルとする世界一周企画のリポーターとして世界を巡った。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F110",
+    "domain": "jados",
+    "source_id": "jados:ネリー・ブライ:s4",
+    "group_id": "jados:ネリー・ブライ",
+    "source": "1889年から1890年にかけて、ジュール・ヴェルヌの『八十日間世界一周』をモデルとする世界一周企画のリポーターとして世界を巡った。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F158",
+    "domain": "jados",
+    "source_id": "jados:雨氷:s10",
+    "group_id": "jados:雨氷",
+    "source": "過冷却状態の水に衝撃を与えると急速に凍結を始めて氷となるが、着氷性の雨も同様に樹木、地面、電線などの（0 °C以下に冷えている）物体に触れた衝撃で凍結する。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F120",
+    "domain": "jados",
+    "source_id": "jados:雨氷:s10",
+    "group_id": "jados:雨氷",
+    "source": "過冷却状態の水に衝撃を与えると急速に凍結を始めて氷となるが、着氷性の雨も同様に樹木、地面、電線などの（0 °C以下に冷えている）物体に触れた衝撃で凍結する。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F017",
+    "domain": "jados",
+    "source_id": "jados:雨氷:s10",
+    "group_id": "jados:雨氷",
+    "source": "過冷却状態の水に衝撃を与えると急速に凍結を始めて氷となるが、着氷性の雨も同様に樹木、地面、電線などの（0 °C以下に冷えている）物体に触れた衝撃で凍結する。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F001",
+    "domain": "jados",
+    "source_id": "jados:カアバ:s1",
+    "group_id": "jados:カアバ",
+    "source": "カアバ（アラビア語: ٱلْكَعْبَة‎、ラテン文字化: al-Kaʿbah、アラビア語発音: [kaʕ.bah]）は、サウジアラビアのマッカにあるマスジド・ハラームの中央に位置する建造物で、イスラームにおける最高の聖地とみなされている聖殿である。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F140",
+    "domain": "jados",
+    "source_id": "jados:カアバ:s1",
+    "group_id": "jados:カアバ",
+    "source": "カアバ（アラビア語: ٱلْكَعْبَة‎、ラテン文字化: al-Kaʿbah、アラビア語発音: [kaʕ.bah]）は、サウジアラビアのマッカにあるマスジド・ハラームの中央に位置する建造物で、イスラームにおける最高の聖地とみなされている聖殿である。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F132",
+    "domain": "jados",
+    "source_id": "jados:カアバ:s1",
+    "group_id": "jados:カアバ",
+    "source": "カアバ（アラビア語: ٱلْكَعْبَة‎、ラテン文字化: al-Kaʿbah、アラビア語発音: [kaʕ.bah]）は、サウジアラビアのマッカにあるマスジド・ハラームの中央に位置する建造物で、イスラームにおける最高の聖地とみなされている聖殿である。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F146",
+    "domain": "jados",
+    "source_id": "jados:湖畔 (絵画):s2",
+    "group_id": "jados:湖畔 (絵画)",
+    "source": "1999年（平成11年）に国指定の重要文化財に指定された。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F124",
+    "domain": "jados",
+    "source_id": "jados:湖畔 (絵画):s2",
+    "group_id": "jados:湖畔 (絵画)",
+    "source": "1999年（平成11年）に国指定の重要文化財に指定された。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F131",
+    "domain": "jados",
+    "source_id": "jados:湖畔 (絵画):s2",
+    "group_id": "jados:湖畔 (絵画)",
+    "source": "1999年（平成11年）に国指定の重要文化財に指定された。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F128",
+    "domain": "jados",
+    "source_id": "jados:乳房再建:s5",
+    "group_id": "jados:乳房再建",
+    "source": "鬼塚(1996または2007)によれば、乳癌手術後の乳房再建が行われたのは1895年のCzernyによるlipoma移植が初であると言う。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F040",
+    "domain": "jados",
+    "source_id": "jados:乳房再建:s5",
+    "group_id": "jados:乳房再建",
+    "source": "鬼塚(1996または2007)によれば、乳癌手術後の乳房再建が行われたのは1895年のCzernyによるlipoma移植が初であると言う。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F147",
+    "domain": "jados",
+    "source_id": "jados:乳房再建:s5",
+    "group_id": "jados:乳房再建",
+    "source": "鬼塚(1996または2007)によれば、乳癌手術後の乳房再建が行われたのは1895年のCzernyによるlipoma移植が初であると言う。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F029",
+    "domain": "jados",
+    "source_id": "jados:オーステナイト系ステンレス鋼:s5",
+    "group_id": "jados:オーステナイト系ステンレス鋼",
+    "source": "オーステナイト系は、ステンレス鋼の耐食性を生み出す主元素であるクロム、オーステナイトを安定させるニッケルを主成分として含み、「クロム・ニッケル系ステンレス鋼」に分類される。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F066",
+    "domain": "jados",
+    "source_id": "jados:オーステナイト系ステンレス鋼:s5",
+    "group_id": "jados:オーステナイト系ステンレス鋼",
+    "source": "オーステナイト系は、ステンレス鋼の耐食性を生み出す主元素であるクロム、オーステナイトを安定させるニッケルを主成分として含み、「クロム・ニッケル系ステンレス鋼」に分類される。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F154",
+    "domain": "jados",
+    "source_id": "jados:オーステナイト系ステンレス鋼:s5",
+    "group_id": "jados:オーステナイト系ステンレス鋼",
+    "source": "オーステナイト系は、ステンレス鋼の耐食性を生み出す主元素であるクロム、オーステナイトを安定させるニッケルを主成分として含み、「クロム・ニッケル系ステンレス鋼」に分類される。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F176",
+    "domain": "jados",
+    "source_id": "jados:ラジニカーント:s2",
+    "group_id": "jados:ラジニカーント",
+    "source": "俳優としてタミル・ナードゥ州映画賞 最優秀主演男優賞、フィルムフェア賞 最優秀タミル語主演男優賞を含む多くの映画賞を受賞しており、インド政府からはパドマ・ブーシャン勲章、パドマ・ヴィブーシャン勲章を授与されている。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F175",
+    "domain": "jados",
+    "source_id": "jados:ラジニカーント:s2",
+    "group_id": "jados:ラジニカーント",
+    "source": "俳優としてタミル・ナードゥ州映画賞 最優秀主演男優賞、フィルムフェア賞 最優秀タミル語主演男優賞を含む多くの映画賞を受賞しており、インド政府からはパドマ・ブーシャン勲章、パドマ・ヴィブーシャン勲章を授与されている。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F015",
+    "domain": "jados",
+    "source_id": "jados:ラジニカーント:s2",
+    "group_id": "jados:ラジニカーント",
+    "source": "俳優としてタミル・ナードゥ州映画賞 最優秀主演男優賞、フィルムフェア賞 最優秀タミル語主演男優賞を含む多くの映画賞を受賞しており、インド政府からはパドマ・ブーシャン勲章、パドマ・ヴィブーシャン勲章を授与されている。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F026",
+    "domain": "jados",
+    "source_id": "jados:八丈小島のマレー糸状虫症:s8",
+    "group_id": "jados:八丈小島のマレー糸状虫症",
+    "source": "この八丈小島で得られた一連の治験データや経験は、のちに続く愛媛県佐田岬半島、長崎県、鹿児島県、奄美、沖縄県各所での集団治療を経て、最終的に日本国内でのフィラリア症根絶へ向かう契機となる日本の公衆衛生史上重要な意義を持つものであった。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F011",
+    "domain": "jados",
+    "source_id": "jados:八丈小島のマレー糸状虫症:s8",
+    "group_id": "jados:八丈小島のマレー糸状虫症",
+    "source": "この八丈小島で得られた一連の治験データや経験は、のちに続く愛媛県佐田岬半島、長崎県、鹿児島県、奄美、沖縄県各所での集団治療を経て、最終的に日本国内でのフィラリア症根絶へ向かう契機となる日本の公衆衛生史上重要な意義を持つものであった。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F098",
+    "domain": "jados",
+    "source_id": "jados:八丈小島のマレー糸状虫症:s8",
+    "group_id": "jados:八丈小島のマレー糸状虫症",
+    "source": "この八丈小島で得られた一連の治験データや経験は、のちに続く愛媛県佐田岬半島、長崎県、鹿児島県、奄美、沖縄県各所での集団治療を経て、最終的に日本国内でのフィラリア症根絶へ向かう契機となる日本の公衆衛生史上重要な意義を持つものであった。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F116",
+    "domain": "jados",
+    "source_id": "jados:横浜新田競馬場:s1",
+    "group_id": "jados:横浜新田競馬場",
+    "source": "横浜新田競馬場（よこはましんでんけいばじょう）は、横浜新田（現在の横浜山下町横浜中華街）に1862年（文久2年）に作られた日本初の洋式競馬場。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F107",
+    "domain": "jados",
+    "source_id": "jados:横浜新田競馬場:s1",
+    "group_id": "jados:横浜新田競馬場",
+    "source": "横浜新田競馬場（よこはましんでんけいばじょう）は、横浜新田（現在の横浜山下町横浜中華街）に1862年（文久2年）に作られた日本初の洋式競馬場。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F035",
+    "domain": "jados",
+    "source_id": "jados:横浜新田競馬場:s1",
+    "group_id": "jados:横浜新田競馬場",
+    "source": "横浜新田競馬場（よこはましんでんけいばじょう）は、横浜新田（現在の横浜山下町横浜中華街）に1862年（文久2年）に作られた日本初の洋式競馬場。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F171",
+    "domain": "jados",
+    "source_id": "jados:発泡プラスチック:s2",
+    "group_id": "jados:発泡プラスチック",
+    "source": "基本的にどの合成樹脂も発泡成形させることは可能だが、実際には成形性や性能および価格が影響し、実用化されている種類はある程度限られている。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F150",
+    "domain": "jados",
+    "source_id": "jados:発泡プラスチック:s2",
+    "group_id": "jados:発泡プラスチック",
+    "source": "基本的にどの合成樹脂も発泡成形させることは可能だが、実際には成形性や性能および価格が影響し、実用化されている種類はある程度限られている。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F074",
+    "domain": "jados",
+    "source_id": "jados:発泡プラスチック:s2",
+    "group_id": "jados:発泡プラスチック",
+    "source": "基本的にどの合成樹脂も発泡成形させることは可能だが、実際には成形性や性能および価格が影響し、実用化されている種類はある程度限られている。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F177",
+    "domain": "jados",
+    "source_id": "jados:安政東海地震:s3",
+    "group_id": "jados:安政東海地震",
+    "source": "フィリピン海プレートの沈み込みに伴うプレート境界型の巨大地震と推定されている。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F023",
+    "domain": "jados",
+    "source_id": "jados:安政東海地震:s3",
+    "group_id": "jados:安政東海地震",
+    "source": "フィリピン海プレートの沈み込みに伴うプレート境界型の巨大地震と推定されている。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F143",
+    "domain": "jados",
+    "source_id": "jados:安政東海地震:s3",
+    "group_id": "jados:安政東海地震",
+    "source": "フィリピン海プレートの沈み込みに伴うプレート境界型の巨大地震と推定されている。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F136",
+    "domain": "jados",
+    "source_id": "jados:南極点:s3",
+    "group_id": "jados:南極点",
+    "source": "南極点の地理座標は、緯度であれば単純に南緯90度と与えられる。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F163",
+    "domain": "jados",
+    "source_id": "jados:南極点:s3",
+    "group_id": "jados:南極点",
+    "source": "南極点の地理座標は、緯度であれば単純に南緯90度と与えられる。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F137",
+    "domain": "jados",
+    "source_id": "jados:南極点:s3",
+    "group_id": "jados:南極点",
+    "source": "南極点の地理座標は、緯度であれば単純に南緯90度と与えられる。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F156",
+    "domain": "jados",
+    "source_id": "jados:ダレイオス1世:s4",
+    "group_id": "jados:ダレイオス1世",
+    "source": "彼は自らの出自、即位の経緯、そして各地の反乱の鎮圧などの業績をベヒストゥン碑文として知られる碑文に複数の言語で記録させており、これは近代における楔形文字と古代ペルシア語解読のための貴重な資料を提供した。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F020",
+    "domain": "jados",
+    "source_id": "jados:ダレイオス1世:s4",
+    "group_id": "jados:ダレイオス1世",
+    "source": "彼は自らの出自、即位の経緯、そして各地の反乱の鎮圧などの業績をベヒストゥン碑文として知られる碑文に複数の言語で記録させており、これは近代における楔形文字と古代ペルシア語解読のための貴重な資料を提供した。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F063",
+    "domain": "jados",
+    "source_id": "jados:ダレイオス1世:s4",
+    "group_id": "jados:ダレイオス1世",
+    "source": "彼は自らの出自、即位の経緯、そして各地の反乱の鎮圧などの業績をベヒストゥン碑文として知られる碑文に複数の言語で記録させており、これは近代における楔形文字と古代ペルシア語解読のための貴重な資料を提供した。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F118",
+    "domain": "jados",
+    "source_id": "jados:那須塩原市図書館:s6",
+    "group_id": "jados:那須塩原市図書館",
+    "source": "敷地面積は4,011.49 m2、建築面積は3,078.21 m2（建ぺい率76.73%）、延床面積は4,967.69 m2（容積率120.51%）で、鉄骨構造地上2階建てである。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F130",
+    "domain": "jados",
+    "source_id": "jados:那須塩原市図書館:s6",
+    "group_id": "jados:那須塩原市図書館",
+    "source": "敷地面積は4,011.49 m2、建築面積は3,078.21 m2（建ぺい率76.73%）、延床面積は4,967.69 m2（容積率120.51%）で、鉄骨構造地上2階建てである。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F088",
+    "domain": "jados",
+    "source_id": "jados:那須塩原市図書館:s6",
+    "group_id": "jados:那須塩原市図書館",
+    "source": "敷地面積は4,011.49 m2、建築面積は3,078.21 m2（建ぺい率76.73%）、延床面積は4,967.69 m2（容積率120.51%）で、鉄骨構造地上2階建てである。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F091",
+    "domain": "jados",
+    "source_id": "jados:中世日本語:s2",
+    "group_id": "jados:中世日本語",
+    "source": "この時期に古代から備わっていた特徴の多くは失われ、現在の日本語に近い形となった。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F014",
+    "domain": "jados",
+    "source_id": "jados:中世日本語:s2",
+    "group_id": "jados:中世日本語",
+    "source": "この時期に古代から備わっていた特徴の多くは失われ、現在の日本語に近い形となった。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F097",
+    "domain": "jados",
+    "source_id": "jados:中世日本語:s2",
+    "group_id": "jados:中世日本語",
+    "source": "この時期に古代から備わっていた特徴の多くは失われ、現在の日本語に近い形となった。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F048",
+    "domain": "jados",
+    "source_id": "jados:ベーカーストリート・アンド・ウォータールー鉄道:s2",
+    "group_id": "jados:ベーカーストリート・アンド・ウォータールー鉄道",
+    "source": "チューブと呼ばれる断面の小さなトンネルを使用した地下鉄の一路線で、ベーカールー・チューブ（英語：Bakerloo tube）とも呼ばれた。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F139",
+    "domain": "jados",
+    "source_id": "jados:ベーカーストリート・アンド・ウォータールー鉄道:s2",
+    "group_id": "jados:ベーカーストリート・アンド・ウォータールー鉄道",
+    "source": "チューブと呼ばれる断面の小さなトンネルを使用した地下鉄の一路線で、ベーカールー・チューブ（英語：Bakerloo tube）とも呼ばれた。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F168",
+    "domain": "jados",
+    "source_id": "jados:ベーカーストリート・アンド・ウォータールー鉄道:s2",
+    "group_id": "jados:ベーカーストリート・アンド・ウォータールー鉄道",
+    "source": "チューブと呼ばれる断面の小さなトンネルを使用した地下鉄の一路線で、ベーカールー・チューブ（英語：Bakerloo tube）とも呼ばれた。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F077",
+    "domain": "jados",
+    "source_id": "jados:エメリヤーエンコ・ヒョードル:s1",
+    "group_id": "jados:エメリヤーエンコ・ヒョードル",
+    "source": "柔道の国際大会で活躍したのち総合格闘技に転向、2000年にリングスの大会で来日、ヘビー級と無差別級の王座に就く。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F089",
+    "domain": "jados",
+    "source_id": "jados:エメリヤーエンコ・ヒョードル:s1",
+    "group_id": "jados:エメリヤーエンコ・ヒョードル",
+    "source": "柔道の国際大会で活躍したのち総合格闘技に転向、2000年にリングスの大会で来日、ヘビー級と無差別級の王座に就く。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F159",
+    "domain": "jados",
+    "source_id": "jados:エメリヤーエンコ・ヒョードル:s1",
+    "group_id": "jados:エメリヤーエンコ・ヒョードル",
+    "source": "柔道の国際大会で活躍したのち総合格闘技に転向、2000年にリングスの大会で来日、ヘビー級と無差別級の王座に就く。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F030",
+    "domain": "jados",
+    "source_id": "jados:二股ソケット:s4",
+    "group_id": "jados:二股ソケット",
+    "source": "そこで登場したのが二股ソケットである。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F152",
+    "domain": "jados",
+    "source_id": "jados:二股ソケット:s4",
+    "group_id": "jados:二股ソケット",
+    "source": "そこで登場したのが二股ソケットである。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F050",
+    "domain": "jados",
+    "source_id": "jados:二股ソケット:s4",
+    "group_id": "jados:二股ソケット",
+    "source": "そこで登場したのが二股ソケットである。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F081",
+    "domain": "jados",
+    "source_id": "jados:ティウィ諸島:s2",
+    "group_id": "jados:ティウィ諸島",
+    "source": "主島メルヴィル島とバサースト島および周辺の小さな9つの無人島から構成される。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F133",
+    "domain": "jados",
+    "source_id": "jados:ティウィ諸島:s2",
+    "group_id": "jados:ティウィ諸島",
+    "source": "主島メルヴィル島とバサースト島および周辺の小さな9つの無人島から構成される。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F059",
+    "domain": "jados",
+    "source_id": "jados:ティウィ諸島:s2",
+    "group_id": "jados:ティウィ諸島",
+    "source": "主島メルヴィル島とバサースト島および周辺の小さな9つの無人島から構成される。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F125",
+    "domain": "jados",
+    "source_id": "jados:ある心の風景:s4",
+    "group_id": "jados:ある心の風景",
+    "source": "対象との交感により暗い鬱屈した気持から解放される瞬間の心の微妙な感覚を、俯瞰的なもう一つの自己の視点で捉えることで、さらにその浄化の状態がもたらされることに自覚的になった意識が描かれ、その後の作品に連なる自我分離や死の意識の萌芽が見られる転換的な作品でもある。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F086",
+    "domain": "jados",
+    "source_id": "jados:ある心の風景:s4",
+    "group_id": "jados:ある心の風景",
+    "source": "対象との交感により暗い鬱屈した気持から解放される瞬間の心の微妙な感覚を、俯瞰的なもう一つの自己の視点で捉えることで、さらにその浄化の状態がもたらされることに自覚的になった意識が描かれ、その後の作品に連なる自我分離や死の意識の萌芽が見られる転換的な作品でもある。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F114",
+    "domain": "jados",
+    "source_id": "jados:ある心の風景:s4",
+    "group_id": "jados:ある心の風景",
+    "source": "対象との交感により暗い鬱屈した気持から解放される瞬間の心の微妙な感覚を、俯瞰的なもう一つの自己の視点で捉えることで、さらにその浄化の状態がもたらされることに自覚的になった意識が描かれ、その後の作品に連なる自我分離や死の意識の萌芽が見られる転換的な作品でもある。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F004",
+    "domain": "jados",
+    "source_id": "jados:ドイツのための選択肢:s1",
+    "group_id": "jados:ドイツのための選択肢",
+    "source": "ギリシャ経済危機でドイツが多額の支援をすることに反発し、2013年2月6日にベルリンで反EUを掲げて設立された。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F180",
+    "domain": "jados",
+    "source_id": "jados:ドイツのための選択肢:s1",
+    "group_id": "jados:ドイツのための選択肢",
+    "source": "ギリシャ経済危機でドイツが多額の支援をすることに反発し、2013年2月6日にベルリンで反EUを掲げて設立された。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F005",
+    "domain": "jados",
+    "source_id": "jados:ドイツのための選択肢:s1",
+    "group_id": "jados:ドイツのための選択肢",
+    "source": "ギリシャ経済危機でドイツが多額の支援をすることに反発し、2013年2月6日にベルリンで反EUを掲げて設立された。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F084",
+    "domain": "jados",
+    "source_id": "jados:福岡県西方沖地震:s3",
+    "group_id": "jados:福岡県西方沖地震",
+    "source": "福岡市および志摩町・前原市（現・糸島市）と周辺市町村を中心に被害が発生した。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F033",
+    "domain": "jados",
+    "source_id": "jados:福岡県西方沖地震:s3",
+    "group_id": "jados:福岡県西方沖地震",
+    "source": "福岡市および志摩町・前原市（現・糸島市）と周辺市町村を中心に被害が発生した。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F165",
+    "domain": "jados",
+    "source_id": "jados:福岡県西方沖地震:s3",
+    "group_id": "jados:福岡県西方沖地震",
+    "source": "福岡市および志摩町・前原市（現・糸島市）と周辺市町村を中心に被害が発生した。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F142",
+    "domain": "jados",
+    "source_id": "jados:ノストラダムス:s2",
+    "group_id": "jados:ノストラダムス",
+    "source": "南仏でのペスト流行時には積極的に治療にあたり、後年にその時の経験などを踏まえて『化粧品とジャム論』などを著した。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F064",
+    "domain": "jados",
+    "source_id": "jados:ノストラダムス:s2",
+    "group_id": "jados:ノストラダムス",
+    "source": "南仏でのペスト流行時には積極的に治療にあたり、後年にその時の経験などを踏まえて『化粧品とジャム論』などを著した。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F112",
+    "domain": "jados",
+    "source_id": "jados:ノストラダムス:s2",
+    "group_id": "jados:ノストラダムス",
+    "source": "南仏でのペスト流行時には積極的に治療にあたり、後年にその時の経験などを踏まえて『化粧品とジャム論』などを著した。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F003",
+    "domain": "jados",
+    "source_id": "jados:著作権法 (アメリカ合衆国):s5",
+    "group_id": "jados:著作権法 (アメリカ合衆国)",
+    "source": "また世界的に見ても米国著作権法は主流から外れ、他の先進国よりも著作権保護の水準が低い状況が長らく続いており、国内外から批判の声が上がっている。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F075",
+    "domain": "jados",
+    "source_id": "jados:著作権法 (アメリカ合衆国):s5",
+    "group_id": "jados:著作権法 (アメリカ合衆国)",
+    "source": "また世界的に見ても米国著作権法は主流から外れ、他の先進国よりも著作権保護の水準が低い状況が長らく続いており、国内外から批判の声が上がっている。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F002",
+    "domain": "jados",
+    "source_id": "jados:著作権法 (アメリカ合衆国):s5",
+    "group_id": "jados:著作権法 (アメリカ合衆国)",
+    "source": "また世界的に見ても米国著作権法は主流から外れ、他の先進国よりも著作権保護の水準が低い状況が長らく続いており、国内外から批判の声が上がっている。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F153",
+    "domain": "jados",
+    "source_id": "jados:蒲原鉄道線:s3",
+    "group_id": "jados:蒲原鉄道線",
+    "source": "1985年（昭和60年）4月に加茂 - 村松間が廃止となり、村松 - 五泉間を結ぶ延長4.2kmの短距離路線として知られていたが、1999年（平成11年）10月に全線が廃止された。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F045",
+    "domain": "jados",
+    "source_id": "jados:蒲原鉄道線:s3",
+    "group_id": "jados:蒲原鉄道線",
+    "source": "1985年（昭和60年）4月に加茂 - 村松間が廃止となり、村松 - 五泉間を結ぶ延長4.2kmの短距離路線として知られていたが、1999年（平成11年）10月に全線が廃止された。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F166",
+    "domain": "jados",
+    "source_id": "jados:蒲原鉄道線:s3",
+    "group_id": "jados:蒲原鉄道線",
+    "source": "1985年（昭和60年）4月に加茂 - 村松間が廃止となり、村松 - 五泉間を結ぶ延長4.2kmの短距離路線として知られていたが、1999年（平成11年）10月に全線が廃止された。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F051",
+    "domain": "jados",
+    "source_id": "jados:半金属 (バンド理論):s4",
+    "group_id": "jados:半金属 (バンド理論)",
+    "source": "半金属は電荷のキャリアーが少なく、その有効質量は小さく移動度は大きい。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F127",
+    "domain": "jados",
+    "source_id": "jados:半金属 (バンド理論):s4",
+    "group_id": "jados:半金属 (バンド理論)",
+    "source": "半金属は電荷のキャリアーが少なく、その有効質量は小さく移動度は大きい。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F062",
+    "domain": "jados",
+    "source_id": "jados:半金属 (バンド理論):s4",
+    "group_id": "jados:半金属 (バンド理論)",
+    "source": "半金属は電荷のキャリアーが少なく、その有効質量は小さく移動度は大きい。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F087",
+    "domain": "jados",
+    "source_id": "jados:小田急10000形電車:s1",
+    "group_id": "jados:小田急10000形電車",
+    "source": "小田急開業60周年を記念して1987年に登場した特急車両で、前後の展望席以外の客室を高床化した車両である。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F170",
+    "domain": "jados",
+    "source_id": "jados:小田急10000形電車:s1",
+    "group_id": "jados:小田急10000形電車",
+    "source": "小田急開業60周年を記念して1987年に登場した特急車両で、前後の展望席以外の客室を高床化した車両である。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F178",
+    "domain": "jados",
+    "source_id": "jados:小田急10000形電車:s1",
+    "group_id": "jados:小田急10000形電車",
+    "source": "小田急開業60周年を記念して1987年に登場した特急車両で、前後の展望席以外の客室を高床化した車両である。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F141",
+    "domain": "jados",
+    "source_id": "jados:小田急ロマンスカー:s4",
+    "group_id": "jados:小田急ロマンスカー",
+    "source": "本項では、「小田急」と表記した場合、小田原急行鉄道および小田急電鉄を指すものとし、箱根登山鉄道箱根湯本駅に乗り入れる特急列車については、特に区別の必要がない場合は「箱根特急」と標記する。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F008",
+    "domain": "jados",
+    "source_id": "jados:小田急ロマンスカー:s4",
+    "group_id": "jados:小田急ロマンスカー",
+    "source": "本項では、「小田急」と表記した場合、小田原急行鉄道および小田急電鉄を指すものとし、箱根登山鉄道箱根湯本駅に乗り入れる特急列車については、特に区別の必要がない場合は「箱根特急」と標記する。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F119",
+    "domain": "jados",
+    "source_id": "jados:小田急ロマンスカー:s4",
+    "group_id": "jados:小田急ロマンスカー",
+    "source": "本項では、「小田急」と表記した場合、小田原急行鉄道および小田急電鉄を指すものとし、箱根登山鉄道箱根湯本駅に乗り入れる特急列車については、特に区別の必要がない場合は「箱根特急」と標記する。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F031",
+    "domain": "jados",
+    "source_id": "jados:タルボサウルス:s7",
+    "group_id": "jados:タルボサウルス",
+    "source": "大半のティラノサウルス科のように、タルボサウルスは巨大な二足歩行の捕食動物であり、体重は最大5トンで60本もの歯が生えていた。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F042",
+    "domain": "jados",
+    "source_id": "jados:タルボサウルス:s7",
+    "group_id": "jados:タルボサウルス",
+    "source": "大半のティラノサウルス科のように、タルボサウルスは巨大な二足歩行の捕食動物であり、体重は最大5トンで60本もの歯が生えていた。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F060",
+    "domain": "jados",
+    "source_id": "jados:タルボサウルス:s7",
+    "group_id": "jados:タルボサウルス",
+    "source": "大半のティラノサウルス科のように、タルボサウルスは巨大な二足歩行の捕食動物であり、体重は最大5トンで60本もの歯が生えていた。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F049",
+    "domain": "jados",
+    "source_id": "jados:リチウム:s4",
+    "group_id": "jados:リチウム",
+    "source": "アルカリ金属元素の一つ。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/jados/plain.jsonl"
+  },
+  {
+    "record_id": "F076",
+    "domain": "jados",
+    "source_id": "jados:リチウム:s4",
+    "group_id": "jados:リチウム",
+    "source": "アルカリ金属元素の一つ。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/jados/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F162",
+    "domain": "jados",
+    "source_id": "jados:リチウム:s4",
+    "group_id": "jados:リチウム",
+    "source": "アルカリ金属元素の一つ。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/jados/joint.jsonl"
+  },
+  {
+    "record_id": "F101",
+    "domain": "matcha",
+    "source_id": "matcha:11214",
+    "group_id": "matcha-source:11214",
+    "source": "送れる荷物はひとつにつき最大３０ｋｇまで。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F099",
+    "domain": "matcha",
+    "source_id": "matcha:11214",
+    "group_id": "matcha-source:11214",
+    "source": "送れる荷物はひとつにつき最大３０ｋｇまで。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F172",
+    "domain": "matcha",
+    "source_id": "matcha:11214",
+    "group_id": "matcha-source:11214",
+    "source": "送れる荷物はひとつにつき最大３０ｋｇまで。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F028",
+    "domain": "matcha",
+    "source_id": "matcha:10775",
+    "group_id": "matcha-source:10775",
+    "source": "お食事は、「ｏｍｏ　ｃａｆｅごはんプレート」（税込１，５５０円）が人気。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F016",
+    "domain": "matcha",
+    "source_id": "matcha:10775",
+    "group_id": "matcha-source:10775",
+    "source": "お食事は、「ｏｍｏ　ｃａｆｅごはんプレート」（税込１，５５０円）が人気。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F043",
+    "domain": "matcha",
+    "source_id": "matcha:10775",
+    "group_id": "matcha-source:10775",
+    "source": "お食事は、「ｏｍｏ　ｃａｆｅごはんプレート」（税込１，５５０円）が人気。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F121",
+    "domain": "matcha",
+    "source_id": "matcha:10275",
+    "group_id": "matcha-source:10275",
+    "source": "”炭”はさっぱりとしたココナッツの風味のアイスに、ココナッツの殻から作ったチャコールパウダー（炭）のつぶつぶの食感が楽しい！",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F071",
+    "domain": "matcha",
+    "source_id": "matcha:10275",
+    "group_id": "matcha-source:10275",
+    "source": "”炭”はさっぱりとしたココナッツの風味のアイスに、ココナッツの殻から作ったチャコールパウダー（炭）のつぶつぶの食感が楽しい！",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F108",
+    "domain": "matcha",
+    "source_id": "matcha:10275",
+    "group_id": "matcha-source:10275",
+    "source": "”炭”はさっぱりとしたココナッツの風味のアイスに、ココナッツの殻から作ったチャコールパウダー（炭）のつぶつぶの食感が楽しい！",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F027",
+    "domain": "matcha",
+    "source_id": "matcha:8732",
+    "group_id": "matcha-source:8732",
+    "source": "グリーン席は席数が少なく、値段は指定席と比べ数千円高くなりますが、通常より席が広く、快適で静かに過ごすことができます。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F095",
+    "domain": "matcha",
+    "source_id": "matcha:8732",
+    "group_id": "matcha-source:8732",
+    "source": "グリーン席は席数が少なく、値段は指定席と比べ数千円高くなりますが、通常より席が広く、快適で静かに過ごすことができます。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F044",
+    "domain": "matcha",
+    "source_id": "matcha:8732",
+    "group_id": "matcha-source:8732",
+    "source": "グリーン席は席数が少なく、値段は指定席と比べ数千円高くなりますが、通常より席が広く、快適で静かに過ごすことができます。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F024",
+    "domain": "matcha",
+    "source_id": "matcha:13808",
+    "group_id": "matcha-source:13808",
+    "source": "日本にはさまざまな移動手段がありますが、レンタサイクルを選んで観光地を巡る人も多いでしょう。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F173",
+    "domain": "matcha",
+    "source_id": "matcha:13808",
+    "group_id": "matcha-source:13808",
+    "source": "日本にはさまざまな移動手段がありますが、レンタサイクルを選んで観光地を巡る人も多いでしょう。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F115",
+    "domain": "matcha",
+    "source_id": "matcha:13808",
+    "group_id": "matcha-source:13808",
+    "source": "日本にはさまざまな移動手段がありますが、レンタサイクルを選んで観光地を巡る人も多いでしょう。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F039",
+    "domain": "matcha",
+    "source_id": "matcha:7395",
+    "group_id": "matcha-source:7395",
+    "source": "また関西には滋賀県の琵琶湖や和歌山県の熊野など、パワースポットとして名高い自然があり、国内外から多くの観光客が訪れています。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F054",
+    "domain": "matcha",
+    "source_id": "matcha:7395",
+    "group_id": "matcha-source:7395",
+    "source": "また関西には滋賀県の琵琶湖や和歌山県の熊野など、パワースポットとして名高い自然があり、国内外から多くの観光客が訪れています。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F082",
+    "domain": "matcha",
+    "source_id": "matcha:7395",
+    "group_id": "matcha-source:7395",
+    "source": "また関西には滋賀県の琵琶湖や和歌山県の熊野など、パワースポットとして名高い自然があり、国内外から多くの観光客が訪れています。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F149",
+    "domain": "matcha",
+    "source_id": "matcha:13079",
+    "group_id": "matcha-source:13079",
+    "source": "なお、東京から鹿児島までは約１，４００ｋｍで、約１６時間、高速道路料金は２７，０００円程度です。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F151",
+    "domain": "matcha",
+    "source_id": "matcha:13079",
+    "group_id": "matcha-source:13079",
+    "source": "なお、東京から鹿児島までは約１，４００ｋｍで、約１６時間、高速道路料金は２７，０００円程度です。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F092",
+    "domain": "matcha",
+    "source_id": "matcha:13079",
+    "group_id": "matcha-source:13079",
+    "source": "なお、東京から鹿児島までは約１，４００ｋｍで、約１６時間、高速道路料金は２７，０００円程度です。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F072",
+    "domain": "matcha",
+    "source_id": "matcha:9406",
+    "group_id": "matcha-source:9406",
+    "source": "１７Ｆに無料の展望ルームがあります。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F126",
+    "domain": "matcha",
+    "source_id": "matcha:9406",
+    "group_id": "matcha-source:9406",
+    "source": "１７Ｆに無料の展望ルームがあります。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F069",
+    "domain": "matcha",
+    "source_id": "matcha:9406",
+    "group_id": "matcha-source:9406",
+    "source": "１７Ｆに無料の展望ルームがあります。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F103",
+    "domain": "matcha",
+    "source_id": "matcha:10607",
+    "group_id": "matcha-source:10607",
+    "source": "普通とは一味違うゲストハウス。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F056",
+    "domain": "matcha",
+    "source_id": "matcha:10607",
+    "group_id": "matcha-source:10607",
+    "source": "普通とは一味違うゲストハウス。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F085",
+    "domain": "matcha",
+    "source_id": "matcha:10607",
+    "group_id": "matcha-source:10607",
+    "source": "普通とは一味違うゲストハウス。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F038",
+    "domain": "matcha",
+    "source_id": "matcha:11921",
+    "group_id": "matcha-source:11921",
+    "source": "日本で英語は通じる？",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F080",
+    "domain": "matcha",
+    "source_id": "matcha:11921",
+    "group_id": "matcha-source:11921",
+    "source": "日本で英語は通じる？",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F167",
+    "domain": "matcha",
+    "source_id": "matcha:11921",
+    "group_id": "matcha-source:11921",
+    "source": "日本で英語は通じる？",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F010",
+    "domain": "matcha",
+    "source_id": "matcha:5179",
+    "group_id": "matcha-source:5179",
+    "source": "「富士山うまいものフェスタ」でご当地グルメを堪能",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F104",
+    "domain": "matcha",
+    "source_id": "matcha:5179",
+    "group_id": "matcha-source:5179",
+    "source": "「富士山うまいものフェスタ」でご当地グルメを堪能",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F090",
+    "domain": "matcha",
+    "source_id": "matcha:5179",
+    "group_id": "matcha-source:5179",
+    "source": "「富士山うまいものフェスタ」でご当地グルメを堪能",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F093",
+    "domain": "matcha",
+    "source_id": "matcha:7225",
+    "group_id": "matcha-source:7225",
+    "source": "また日が暮れても門が閉じられないため、夜間も参拝をすることができます。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F179",
+    "domain": "matcha",
+    "source_id": "matcha:7225",
+    "group_id": "matcha-source:7225",
+    "source": "また日が暮れても門が閉じられないため、夜間も参拝をすることができます。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F013",
+    "domain": "matcha",
+    "source_id": "matcha:7225",
+    "group_id": "matcha-source:7225",
+    "source": "また日が暮れても門が閉じられないため、夜間も参拝をすることができます。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F174",
+    "domain": "matcha",
+    "source_id": "matcha:14101",
+    "group_id": "matcha-source:14101",
+    "source": "ぜひ食べてみてくださいね。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F070",
+    "domain": "matcha",
+    "source_id": "matcha:14101",
+    "group_id": "matcha-source:14101",
+    "source": "ぜひ食べてみてくださいね。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F018",
+    "domain": "matcha",
+    "source_id": "matcha:14101",
+    "group_id": "matcha-source:14101",
+    "source": "ぜひ食べてみてくださいね。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F157",
+    "domain": "matcha",
+    "source_id": "matcha:13752",
+    "group_id": "matcha-source:13752",
+    "source": "国内外からの旅行者に注目されています。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F006",
+    "domain": "matcha",
+    "source_id": "matcha:13752",
+    "group_id": "matcha-source:13752",
+    "source": "国内外からの旅行者に注目されています。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F065",
+    "domain": "matcha",
+    "source_id": "matcha:13752",
+    "group_id": "matcha-source:13752",
+    "source": "国内外からの旅行者に注目されています。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F007",
+    "domain": "matcha",
+    "source_id": "matcha:12147",
+    "group_id": "matcha-source:12147",
+    "source": "今回は、夏（６月、７月、８月）に行われる行事や特徴的なまつりをご紹介します。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F155",
+    "domain": "matcha",
+    "source_id": "matcha:12147",
+    "group_id": "matcha-source:12147",
+    "source": "今回は、夏（６月、７月、８月）に行われる行事や特徴的なまつりをご紹介します。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F032",
+    "domain": "matcha",
+    "source_id": "matcha:12147",
+    "group_id": "matcha-source:12147",
+    "source": "今回は、夏（６月、７月、８月）に行われる行事や特徴的なまつりをご紹介します。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F135",
+    "domain": "matcha",
+    "source_id": "matcha:5795",
+    "group_id": "matcha-source:5795",
+    "source": "ＧＴＮ　ＥＰＯＳカードに申し込み可能！同時申し込みで割引も",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F052",
+    "domain": "matcha",
+    "source_id": "matcha:5795",
+    "group_id": "matcha-source:5795",
+    "source": "ＧＴＮ　ＥＰＯＳカードに申し込み可能！同時申し込みで割引も",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F161",
+    "domain": "matcha",
+    "source_id": "matcha:5795",
+    "group_id": "matcha-source:5795",
+    "source": "ＧＴＮ　ＥＰＯＳカードに申し込み可能！同時申し込みで割引も",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F068",
+    "domain": "matcha",
+    "source_id": "matcha:10877",
+    "group_id": "matcha-source:10877",
+    "source": "伝統的なくず餅の原料を混ぜ合わせて作られています。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F025",
+    "domain": "matcha",
+    "source_id": "matcha:10877",
+    "group_id": "matcha-source:10877",
+    "source": "伝統的なくず餅の原料を混ぜ合わせて作られています。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F012",
+    "domain": "matcha",
+    "source_id": "matcha:10877",
+    "group_id": "matcha-source:10877",
+    "source": "伝統的なくず餅の原料を混ぜ合わせて作られています。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F055",
+    "domain": "matcha",
+    "source_id": "matcha:15167",
+    "group_id": "matcha-source:15167",
+    "source": "展望台からは八重瀬町の夜景も一望できます。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F053",
+    "domain": "matcha",
+    "source_id": "matcha:15167",
+    "group_id": "matcha-source:15167",
+    "source": "展望台からは八重瀬町の夜景も一望できます。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F117",
+    "domain": "matcha",
+    "source_id": "matcha:15167",
+    "group_id": "matcha-source:15167",
+    "source": "展望台からは八重瀬町の夜景も一望できます。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F079",
+    "domain": "matcha",
+    "source_id": "matcha:8018",
+    "group_id": "matcha-source:8018",
+    "source": "虹の駅内にもトイレはありますが、乗り換えの時間はあまりありません。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F144",
+    "domain": "matcha",
+    "source_id": "matcha:8018",
+    "group_id": "matcha-source:8018",
+    "source": "虹の駅内にもトイレはありますが、乗り換えの時間はあまりありません。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F111",
+    "domain": "matcha",
+    "source_id": "matcha:8018",
+    "group_id": "matcha-source:8018",
+    "source": "虹の駅内にもトイレはありますが、乗り換えの時間はあまりありません。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F106",
+    "domain": "matcha",
+    "source_id": "matcha:9150",
+    "group_id": "matcha-source:9150",
+    "source": "埼玉県は豊かな自然に恵まれた地域で、野菜や米、フルーツなどの栽培に適しています。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F034",
+    "domain": "matcha",
+    "source_id": "matcha:9150",
+    "group_id": "matcha-source:9150",
+    "source": "埼玉県は豊かな自然に恵まれた地域で、野菜や米、フルーツなどの栽培に適しています。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F047",
+    "domain": "matcha",
+    "source_id": "matcha:9150",
+    "group_id": "matcha-source:9150",
+    "source": "埼玉県は豊かな自然に恵まれた地域で、野菜や米、フルーツなどの栽培に適しています。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F058",
+    "domain": "matcha",
+    "source_id": "matcha:13347",
+    "group_id": "matcha-source:13347",
+    "source": "食事中に鼻をかむ時も、席から離れた音の聞こえないところでしましょう。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F073",
+    "domain": "matcha",
+    "source_id": "matcha:13347",
+    "group_id": "matcha-source:13347",
+    "source": "食事中に鼻をかむ時も、席から離れた音の聞こえないところでしましょう。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F113",
+    "domain": "matcha",
+    "source_id": "matcha:13347",
+    "group_id": "matcha-source:13347",
+    "source": "食事中に鼻をかむ時も、席から離れた音の聞こえないところでしましょう。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F129",
+    "domain": "matcha",
+    "source_id": "matcha:8628",
+    "group_id": "matcha-source:8628",
+    "source": "販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F100",
+    "domain": "matcha",
+    "source_id": "matcha:8628",
+    "group_id": "matcha-source:8628",
+    "source": "販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F061",
+    "domain": "matcha",
+    "source_id": "matcha:8628",
+    "group_id": "matcha-source:8628",
+    "source": "販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F078",
+    "domain": "matcha",
+    "source_id": "matcha:8983",
+    "group_id": "matcha-source:8983",
+    "source": "１３００平方キロメートルのうち、１６９．７平方キロメートルが１９９３年に世界遺産に認定されています。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F160",
+    "domain": "matcha",
+    "source_id": "matcha:8983",
+    "group_id": "matcha-source:8983",
+    "source": "１３００平方キロメートルのうち、１６９．７平方キロメートルが１９９３年に世界遺産に認定されています。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F041",
+    "domain": "matcha",
+    "source_id": "matcha:8983",
+    "group_id": "matcha-source:8983",
+    "source": "１３００平方キロメートルのうち、１６９．７平方キロメートルが１９９３年に世界遺産に認定されています。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F009",
+    "domain": "matcha",
+    "source_id": "matcha:6499",
+    "group_id": "matcha-source:6499",
+    "source": "食事はできますか？",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F021",
+    "domain": "matcha",
+    "source_id": "matcha:6499",
+    "group_id": "matcha-source:6499",
+    "source": "食事はできますか？",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F067",
+    "domain": "matcha",
+    "source_id": "matcha:6499",
+    "group_id": "matcha-source:6499",
+    "source": "食事はできますか？",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F102",
+    "domain": "matcha",
+    "source_id": "matcha:12717",
+    "group_id": "matcha-source:12717",
+    "source": "部屋には脚の短いテーブル、背もたれだけがついた「座椅子」が用意されています。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F083",
+    "domain": "matcha",
+    "source_id": "matcha:12717",
+    "group_id": "matcha-source:12717",
+    "source": "部屋には脚の短いテーブル、背もたれだけがついた「座椅子」が用意されています。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F109",
+    "domain": "matcha",
+    "source_id": "matcha:12717",
+    "group_id": "matcha-source:12717",
+    "source": "部屋には脚の短いテーブル、背もたれだけがついた「座椅子」が用意されています。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F096",
+    "domain": "matcha",
+    "source_id": "matcha:13218",
+    "group_id": "matcha-source:13218",
+    "source": "筆者が好きなメニューは自家製コーヒーゼリーオレ（税込６００円）。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F022",
+    "domain": "matcha",
+    "source_id": "matcha:13218",
+    "group_id": "matcha-source:13218",
+    "source": "筆者が好きなメニューは自家製コーヒーゼリーオレ（税込６００円）。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F046",
+    "domain": "matcha",
+    "source_id": "matcha:13218",
+    "group_id": "matcha-source:13218",
+    "source": "筆者が好きなメニューは自家製コーヒーゼリーオレ（税込６００円）。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F057",
+    "domain": "matcha",
+    "source_id": "matcha:12082",
+    "group_id": "matcha-source:12082",
+    "source": "全国的にも有名なお店なので客層は日本人の観光客がメインですが、日本に住んでいる外国人の常連客のほか、最近では海外の観光客も多く来店するそうです。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F037",
+    "domain": "matcha",
+    "source_id": "matcha:12082",
+    "group_id": "matcha-source:12082",
+    "source": "全国的にも有名なお店なので客層は日本人の観光客がメインですが、日本に住んでいる外国人の常連客のほか、最近では海外の観光客も多く来店するそうです。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F134",
+    "domain": "matcha",
+    "source_id": "matcha:12082",
+    "group_id": "matcha-source:12082",
+    "source": "全国的にも有名なお店なので客層は日本人の観光客がメインですが、日本に住んでいる外国人の常連客のほか、最近では海外の観光客も多く来店するそうです。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F019",
+    "domain": "matcha",
+    "source_id": "matcha:7701",
+    "group_id": "matcha-source:7701",
+    "source": "ここで望める世界遺産の富士山と、一面をピンク色で染める芝桜の景色は、ほかでは見られない絶景です。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F145",
+    "domain": "matcha",
+    "source_id": "matcha:7701",
+    "group_id": "matcha-source:7701",
+    "source": "ここで望める世界遺産の富士山と、一面をピンク色で染める芝桜の景色は、ほかでは見られない絶景です。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F138",
+    "domain": "matcha",
+    "source_id": "matcha:7701",
+    "group_id": "matcha-source:7701",
+    "source": "ここで望める世界遺産の富士山と、一面をピンク色で染める芝桜の景色は、ほかでは見られない絶景です。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F094",
+    "domain": "matcha",
+    "source_id": "matcha:15383",
+    "group_id": "matcha-source:15383",
+    "source": "入り口に入るとすぐに靴箱がありますが、ここでは靴を脱がなくて大丈夫ですよ。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F169",
+    "domain": "matcha",
+    "source_id": "matcha:15383",
+    "group_id": "matcha-source:15383",
+    "source": "入り口に入るとすぐに靴箱がありますが、ここでは靴を脱がなくて大丈夫ですよ。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F148",
+    "domain": "matcha",
+    "source_id": "matcha:15383",
+    "group_id": "matcha-source:15383",
+    "source": "入り口に入るとすぐに靴箱がありますが、ここでは靴を脱がなくて大丈夫ですよ。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  },
+  {
+    "record_id": "F122",
+    "domain": "matcha",
+    "source_id": "matcha:15745",
+    "group_id": "matcha-source:15745",
+    "source": "たとえば、ネギの代わりにリーキを入れて味噌汁を作るなど．．．．．．。",
+    "method": "plain",
+    "prediction_file": "runs/p04/final/matcha/plain.jsonl"
+  },
+  {
+    "record_id": "F123",
+    "domain": "matcha",
+    "source_id": "matcha:15745",
+    "group_id": "matcha-source:15745",
+    "source": "たとえば、ネギの代わりにリーキを入れて味噌汁を作るなど．．．．．．。",
+    "method": "lengthmatch",
+    "prediction_file": "runs/p04/final/matcha/lengthmatch.jsonl"
+  },
+  {
+    "record_id": "F105",
+    "domain": "matcha",
+    "source_id": "matcha:15745",
+    "group_id": "matcha-source:15745",
+    "source": "たとえば、ネギの代わりにリーキを入れて味噌汁を作るなど．．．．．．。",
+    "method": "joint",
+    "prediction_file": "runs/p04/final/matcha/joint.jsonl"
+  }
+]

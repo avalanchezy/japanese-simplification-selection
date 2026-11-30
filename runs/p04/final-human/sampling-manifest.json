@@ -1,0 +1,28 @@
+{
+  "name": "p04-final-human-source-only-v1",
+  "seed": 20260925,
+  "selected_jados_articles": 30,
+  "selected_matcha_normalized_source_groups": 30,
+  "selection_inputs": [
+    "id",
+    "group_id",
+    "source"
+  ],
+  "jados_draw": "Random(seed).sample(sorted article group_id, 30); Random(seed).choice(sorted id within article)",
+  "matcha_draw": "Random(seed+1).sample(sorted normalized-source group_id, 30); choose lowest numeric original-line ID",
+  "anonymous_id_seed": 20260927,
+  "reviewer_order_seeds": {
+    "R01": 20260928,
+    "R02": 20260929
+  },
+  "presentation": "3 rounds x 60 rows; 2 batches x 30 each round; one output per selected source in each round",
+  "no_replacement_for_output_quality_or_duplicates": true,
+  "population": {
+    "jados_articles": 123,
+    "matcha_source_groups": 10869
+  },
+  "source_files": {
+    "jados": "data/processed/p04/segments/test.jsonl",
+    "matcha": "data/processed/p04/matcha/test.jsonl"
+  }
+}

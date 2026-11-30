@@ -1,0 +1,1303 @@
+{
+  "generated_utc": "2026-09-25T18:45:03.474304+00:00",
+  "training_seed": 42,
+  "split_protocol": "single_fixed_train_valid_test",
+  "bootstrap_seed": 20260925,
+  "bootstrap_resamples": 2000,
+  "datasets": {
+    "jados": {
+      "source_path": "data/processed/p04/segments/test.jsonl",
+      "n_rows": 425,
+      "n_groups": 123,
+      "group_unit": "article",
+      "n_references": 578,
+      "reference_width": 2,
+      "metrics": {
+        "identity": {
+          "critical_span_recall": null,
+          "number_recall": 1.0,
+          "number_precision": 1.0,
+          "number_exact": 1.0,
+          "negation_recall": 1.0,
+          "lexical_check_passed": 1.0,
+          "length_ratio": 1.0,
+          "unchanged": 1,
+          "raw_exact_match": 1,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0
+          },
+          "raw_exact_copy_rate": 1,
+          "n": 425,
+          "rewrite_coverage": 0,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 204,
+            "number_precision": 204,
+            "number_exact": 204,
+            "negation_recall": 19,
+            "lexical_check_passed": 425,
+            "length_ratio": 425,
+            "unchanged": 425,
+            "raw_exact_match": 425,
+            "empty_output": 425,
+            "fallback": 425,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 425
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 69.11480177659557,
+          "chrf_signature": "nrefs:var|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 67.4499430582263,
+          "reference_exact_match": 0.0,
+          "sari": 21.337705768652583,
+          "sari_add": 0.0,
+          "sari_keep": 64.01311730595775,
+          "sari_delete": 0.0,
+          "sari_del_precision_variant": 21.337705768652583,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 2,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 1,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0
+        },
+        "polite": {
+          "critical_span_recall": null,
+          "number_recall": 1.0,
+          "number_precision": 1.0,
+          "number_exact": 1.0,
+          "negation_recall": 1.0,
+          "lexical_check_passed": 1.0,
+          "length_ratio": 1.0043319444331418,
+          "unchanged": 0.6517647058823529,
+          "raw_exact_match": 0.6517647058823529,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0
+          },
+          "raw_exact_copy_rate": 0.6517647058823529,
+          "n": 425,
+          "rewrite_coverage": 0.34823529411764703,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 204,
+            "number_precision": 204,
+            "number_exact": 204,
+            "negation_recall": 19,
+            "lexical_check_passed": 425,
+            "length_ratio": 425,
+            "unchanged": 425,
+            "raw_exact_match": 425,
+            "empty_output": 425,
+            "fallback": 425,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 425
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 70.79768227620332,
+          "chrf_signature": "nrefs:var|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 69.33020944435866,
+          "reference_exact_match": 0.05411764705882353,
+          "sari": 28.79653392052391,
+          "sari_add": 14.992533433954879,
+          "sari_keep": 64.80366039984973,
+          "sari_delete": 6.593407927767124,
+          "sari_del_precision_variant": 59.67602482529065,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 2,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.6517647058823529,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0
+        },
+        "plain": {
+          "critical_span_recall": null,
+          "number_recall": 0.7528692032368502,
+          "number_precision": 1.0,
+          "number_exact": 0.6225490196078431,
+          "negation_recall": 0.5263157894736842,
+          "lexical_check_passed": 0.8,
+          "length_ratio": 0.8724524382398737,
+          "unchanged": 0.02588235294117647,
+          "raw_exact_match": 0.02588235294117647,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 0.725,
+            "p50": 0.9777777777777777,
+            "p75": 1.0338983050847457
+          },
+          "raw_exact_copy_rate": 0.02588235294117647,
+          "n": 425,
+          "rewrite_coverage": 0.9741176470588235,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 204,
+            "number_precision": 177,
+            "number_exact": 204,
+            "negation_recall": 19,
+            "lexical_check_passed": 425,
+            "length_ratio": 425,
+            "unchanged": 425,
+            "raw_exact_match": 425,
+            "empty_output": 425,
+            "fallback": 425,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 425
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 74.21825330466675,
+          "chrf_signature": "nrefs:var|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 73.93911400337677,
+          "reference_exact_match": 0.17176470588235293,
+          "sari": 56.053424729791836,
+          "sari_add": 39.7436522756995,
+          "sari_keep": 71.50153932826434,
+          "sari_delete": 56.91508258541166,
+          "sari_del_precision_variant": 65.36475072568399,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 2,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.02588235294117647,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0
+        },
+        "joint": {
+          "critical_span_recall": null,
+          "number_recall": 0.637313258636788,
+          "number_precision": 0.9953125,
+          "number_exact": 0.4852941176470588,
+          "negation_recall": 0.3684210526315789,
+          "lexical_check_passed": 0.7294117647058823,
+          "length_ratio": 0.7492409716758653,
+          "unchanged": 0,
+          "raw_exact_match": 0,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 0.5294117647058824,
+            "p50": 0.7346938775510204,
+            "p75": 0.9887640449438202
+          },
+          "raw_exact_copy_rate": 0,
+          "n": 425,
+          "rewrite_coverage": 1,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 204,
+            "number_precision": 160,
+            "number_exact": 204,
+            "negation_recall": 19,
+            "lexical_check_passed": 425,
+            "length_ratio": 425,
+            "unchanged": 425,
+            "raw_exact_match": 425,
+            "empty_output": 425,
+            "fallback": 425,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 425
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 65.99981516262278,
+          "chrf_signature": "nrefs:var|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 66.63309616240403,
+          "reference_exact_match": 0.1223529411764706,
+          "sari": 58.30614568090815,
+          "sari_add": 35.976078887548454,
+          "sari_keep": 69.69132105829084,
+          "sari_delete": 69.25103709688517,
+          "sari_del_precision_variant": 59.93989915389019,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 2,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0
+        },
+        "lengthmatch": {
+          "critical_span_recall": null,
+          "number_recall": 0.6982940398381575,
+          "number_precision": 1.0,
+          "number_exact": 0.5637254901960784,
+          "negation_recall": 0.42105263157894735,
+          "lexical_check_passed": 0.7670588235294118,
+          "length_ratio": 0.7977735192340666,
+          "unchanged": 0.002352941176470588,
+          "raw_exact_match": 0.002352941176470588,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 0.6,
+            "p50": 0.8387096774193549,
+            "p75": 1.027027027027027
+          },
+          "raw_exact_copy_rate": 0.002352941176470588,
+          "n": 425,
+          "rewrite_coverage": 0.9976470588235294,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 204,
+            "number_precision": 168,
+            "number_exact": 204,
+            "negation_recall": 19,
+            "lexical_check_passed": 425,
+            "length_ratio": 425,
+            "unchanged": 425,
+            "raw_exact_match": 425,
+            "empty_output": 425,
+            "fallback": 425,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 425
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 71.01651761537178,
+          "chrf_signature": "nrefs:var|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 70.9242761012124,
+          "reference_exact_match": 0.15294117647058825,
+          "sari": 58.01558122586547,
+          "sari_add": 37.676252411229406,
+          "sari_keep": 71.46286483867547,
+          "sari_delete": 64.90762642769154,
+          "sari_del_precision_variant": 62.74038858067132,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 2,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.002352941176470588,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0
+        },
+        "random": {
+          "critical_span_recall": null,
+          "number_recall": 0.7596152349828821,
+          "number_precision": 1.0,
+          "number_exact": 0.6323529411764706,
+          "negation_recall": 0.631578947368421,
+          "lexical_check_passed": 0.8094117647058824,
+          "length_ratio": 0.8697743307756375,
+          "unchanged": 0.01411764705882353,
+          "raw_exact_match": 0.01411764705882353,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 0.7272727272727273,
+            "p50": 0.9761904761904762,
+            "p75": 1.0350877192982457
+          },
+          "raw_exact_copy_rate": 0.01411764705882353,
+          "n": 425,
+          "rewrite_coverage": 0.9858823529411764,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 204,
+            "number_precision": 177,
+            "number_exact": 204,
+            "negation_recall": 19,
+            "lexical_check_passed": 425,
+            "length_ratio": 425,
+            "unchanged": 425,
+            "raw_exact_match": 425,
+            "empty_output": 425,
+            "fallback": 425,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 425
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 74.14631320009883,
+          "chrf_signature": "nrefs:var|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 74.00302768469741,
+          "reference_exact_match": 0.18588235294117647,
+          "sari": 55.961256655209205,
+          "sari_add": 38.754112355590884,
+          "sari_keep": 71.59423762199452,
+          "sari_delete": 57.53541998804222,
+          "sari_del_precision_variant": 64.9731439211692,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 2,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.01411764705882353,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0
+        }
+      },
+      "comparisons": {
+        "joint_minus_plain": {
+          "n_pairs": 425,
+          "n_groups": 123,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 2.2527209511163164,
+            "ci95": [
+              0.518432527714557,
+              4.088366055983364
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -8.218438142043965,
+            "ci95": [
+              -9.999552560358572,
+              -6.6342699230242035
+            ]
+          }
+        },
+        "joint_minus_lengthmatch": {
+          "n_pairs": 425,
+          "n_groups": 123,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 0.29056445504268424,
+            "ci95": [
+              -1.1795235045482086,
+              1.7609074942197096
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -5.016702452749001,
+            "ci95": [
+              -6.543376955628192,
+              -3.5533286316148724
+            ]
+          }
+        },
+        "joint_minus_random": {
+          "n_pairs": 425,
+          "n_groups": 123,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 2.344889025698947,
+            "ci95": [
+              0.7271498719426013,
+              4.123030956176176
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -8.14649803747605,
+            "ci95": [
+              -10.050962842511035,
+              -6.426793756731584
+            ]
+          }
+        }
+      },
+      "prediction_metadata": {
+        "identity": {
+          "config": {
+            "input": "data/processed/p04/segments/test.jsonl",
+            "output": "runs/p04/final/jados/identity.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": null,
+            "variant": "identity",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 425,
+          "resumed_offset": 0,
+          "this_process_seconds": 0.004273200000170618,
+          "this_process_length_limited": 0,
+          "backend": null
+        },
+        "polite": {
+          "config": {
+            "input": "data/processed/p04/segments/test.jsonl",
+            "output": "runs/p04/final/jados/polite.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": null,
+            "variant": "polite",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 425,
+          "resumed_offset": 0,
+          "this_process_seconds": 0.005160599997907411,
+          "this_process_length_limited": 0,
+          "backend": null
+        },
+        "plain": {
+          "config": {
+            "input": "data/processed/p04/segments/test.jsonl",
+            "output": "runs/p04/final/jados/plain.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": "runs/p04/formal/sft-s42/adapter/epoch-1",
+            "variant": "plain",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 425,
+          "resumed_offset": 0,
+          "this_process_seconds": 141.41261300000042,
+          "this_process_length_limited": 0,
+          "backend": {
+            "model_name": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter_path": "runs/p04/formal/sft-s42/adapter/epoch-1",
+            "model_source": {
+              "model": "Qwen/Qwen2.5-1.5B-Instruct",
+              "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+            },
+            "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+            "resolved_revision": null,
+            "device": "cuda",
+            "dtype": "torch.bfloat16",
+            "total_parameters": 1552946688,
+            "context_length": 32768,
+            "max_new_tokens": 256,
+            "temperature": 0,
+            "generation_calls": 27,
+            "generated_sequences": 425,
+            "input_tokens": 46060,
+            "output_tokens": 16979,
+            "load_seconds": 2.9888013000017963,
+            "generation_seconds": 141.21316780002235
+          }
+        },
+        "joint": {
+          "config": {
+            "input": "data/processed/p04/segments/test.jsonl",
+            "output": "runs/p04/final/jados/joint.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": "runs/p04/formal/selection-joint-s42/adapter/epoch-1",
+            "variant": "plain",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 425,
+          "resumed_offset": 0,
+          "this_process_seconds": 113.74703399999999,
+          "this_process_length_limited": 0,
+          "backend": {
+            "model_name": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter_path": "runs/p04/formal/selection-joint-s42/adapter/epoch-1",
+            "model_source": {
+              "model": "Qwen/Qwen2.5-1.5B-Instruct",
+              "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+            },
+            "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+            "resolved_revision": null,
+            "device": "cuda",
+            "dtype": "torch.bfloat16",
+            "total_parameters": 1552946688,
+            "context_length": 32768,
+            "max_new_tokens": 256,
+            "temperature": 0,
+            "generation_calls": 27,
+            "generated_sequences": 425,
+            "input_tokens": 46060,
+            "output_tokens": 13921,
+            "load_seconds": 3.826069299997471,
+            "generation_seconds": 113.52115960002266
+          }
+        },
+        "lengthmatch": {
+          "config": {
+            "input": "data/processed/p04/segments/test.jsonl",
+            "output": "runs/p04/final/jados/lengthmatch.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": "runs/p04/formal/selection-lengthmatch-s42/adapter/epoch-1",
+            "variant": "plain",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 425,
+          "resumed_offset": 0,
+          "this_process_seconds": 121.71517209999729,
+          "this_process_length_limited": 0,
+          "backend": {
+            "model_name": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter_path": "runs/p04/formal/selection-lengthmatch-s42/adapter/epoch-1",
+            "model_source": {
+              "model": "Qwen/Qwen2.5-1.5B-Instruct",
+              "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+            },
+            "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+            "resolved_revision": null,
+            "device": "cuda",
+            "dtype": "torch.bfloat16",
+            "total_parameters": 1552946688,
+            "context_length": 32768,
+            "max_new_tokens": 256,
+            "temperature": 0,
+            "generation_calls": 27,
+            "generated_sequences": 425,
+            "input_tokens": 46060,
+            "output_tokens": 15264,
+            "load_seconds": 3.1923969000054058,
+            "generation_seconds": 121.54254339997715
+          }
+        },
+        "random": {
+          "config": {
+            "input": "data/processed/p04/segments/test.jsonl",
+            "output": "runs/p04/final/jados/random.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": "runs/p04/formal/selection-random-s42/adapter/epoch-1",
+            "variant": "plain",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 425,
+          "resumed_offset": 0,
+          "this_process_seconds": 134.7179302000004,
+          "this_process_length_limited": 0,
+          "backend": {
+            "model_name": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter_path": "runs/p04/formal/selection-random-s42/adapter/epoch-1",
+            "model_source": {
+              "model": "Qwen/Qwen2.5-1.5B-Instruct",
+              "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+            },
+            "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+            "resolved_revision": null,
+            "device": "cuda",
+            "dtype": "torch.bfloat16",
+            "total_parameters": 1552946688,
+            "context_length": 32768,
+            "max_new_tokens": 256,
+            "temperature": 0,
+            "generation_calls": 27,
+            "generated_sequences": 425,
+            "input_tokens": 46060,
+            "output_tokens": 16849,
+            "load_seconds": 3.2912186999965343,
+            "generation_seconds": 134.5360894000114
+          }
+        }
+      }
+    },
+    "matcha": {
+      "source_path": "data/processed/p04/matcha/test.jsonl",
+      "n_rows": 11000,
+      "n_groups": 10869,
+      "group_unit": "exact normalized source",
+      "n_references": 11000,
+      "reference_width": 1,
+      "metrics": {
+        "identity": {
+          "critical_span_recall": null,
+          "number_recall": 1.0,
+          "number_precision": 1.0,
+          "number_exact": 1.0,
+          "negation_recall": 1.0,
+          "lexical_check_passed": 1.0,
+          "length_ratio": 1.0,
+          "unchanged": 1,
+          "raw_exact_match": 0.9999090909090909,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0
+          },
+          "raw_exact_copy_rate": 0.9999090909090909,
+          "n": 11000,
+          "rewrite_coverage": 0,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 2291,
+            "number_precision": 2291,
+            "number_exact": 2291,
+            "negation_recall": 987,
+            "lexical_check_passed": 11000,
+            "length_ratio": 11000,
+            "unchanged": 11000,
+            "raw_exact_match": 11000,
+            "empty_output": 11000,
+            "fallback": 11000,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 11000
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 50.40409642122117,
+          "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 54.39327462376087,
+          "reference_exact_match": 0.1159090909090909,
+          "sari": 23.038451645203818,
+          "sari_add": 0.0,
+          "sari_keep": 69.11535493561145,
+          "sari_delete": 0.0,
+          "sari_del_precision_variant": 23.038451645203818,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 1,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 1,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0
+        },
+        "polite": {
+          "critical_span_recall": null,
+          "number_recall": 1.0,
+          "number_precision": 1.0,
+          "number_exact": 1.0,
+          "negation_recall": 1.0,
+          "lexical_check_passed": 1.0,
+          "length_ratio": 1.0018721083734181,
+          "unchanged": 0.9679090909090909,
+          "raw_exact_match": 0.9678181818181818,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0
+          },
+          "raw_exact_copy_rate": 0.9678181818181818,
+          "n": 11000,
+          "rewrite_coverage": 0.032090909090909094,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 2291,
+            "number_precision": 2291,
+            "number_exact": 2291,
+            "negation_recall": 987,
+            "lexical_check_passed": 11000,
+            "length_ratio": 11000,
+            "unchanged": 11000,
+            "raw_exact_match": 11000,
+            "empty_output": 11000,
+            "fallback": 11000,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 11000
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 50.35396674711813,
+          "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 54.3260317689238,
+          "reference_exact_match": 0.11354545454545455,
+          "sari": 23.122979753300644,
+          "sari_add": 0.01286934931253815,
+          "sari_keep": 69.07736364200068,
+          "sari_delete": 0.27870626858871383,
+          "sari_del_precision_variant": 37.89462912470467,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 1,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.9679090909090909,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0
+        },
+        "plain": {
+          "critical_span_recall": null,
+          "number_recall": 0.9077832953214883,
+          "number_precision": 0.9790397855156892,
+          "number_exact": 0.8686131386861314,
+          "negation_recall": 0.895305639986491,
+          "lexical_check_passed": 0.9620909090909091,
+          "length_ratio": 1.1176639192485476,
+          "unchanged": 0.48827272727272725,
+          "raw_exact_match": 0.4009090909090909,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.032258064516129
+          },
+          "raw_exact_copy_rate": 0.4009090909090909,
+          "n": 11000,
+          "rewrite_coverage": 0.5117272727272727,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 2291,
+            "number_precision": 2158,
+            "number_exact": 2329,
+            "negation_recall": 987,
+            "lexical_check_passed": 11000,
+            "length_ratio": 11000,
+            "unchanged": 11000,
+            "raw_exact_match": 11000,
+            "empty_output": 11000,
+            "fallback": 11000,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 11000
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 44.15464405709827,
+          "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 47.65484881304436,
+          "reference_exact_match": 0.05645454545454545,
+          "sari": 28.633604604336295,
+          "sari_add": 2.4718713696051533,
+          "sari_keep": 66.49437097147086,
+          "sari_delete": 16.934571471932873,
+          "sari_del_precision_variant": 38.376983109446165,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 1,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.48827272727272725,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0.004
+        },
+        "joint": {
+          "critical_span_recall": null,
+          "number_recall": 0.7920282624887601,
+          "number_precision": 0.9927906918428245,
+          "number_exact": 0.7473913043478261,
+          "negation_recall": 0.7548125633232016,
+          "lexical_check_passed": 0.9234545454545454,
+          "length_ratio": 0.9942548132490644,
+          "unchanged": 0.2575454545454545,
+          "raw_exact_match": 0.21,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 0.7931034482758621,
+            "p50": 1.0,
+            "p75": 1.0263157894736843
+          },
+          "raw_exact_copy_rate": 0.21,
+          "n": 11000,
+          "rewrite_coverage": 0.7424545454545455,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 2291,
+            "number_precision": 1899,
+            "number_exact": 2300,
+            "negation_recall": 987,
+            "lexical_check_passed": 11000,
+            "length_ratio": 11000,
+            "unchanged": 11000,
+            "raw_exact_match": 11000,
+            "empty_output": 11000,
+            "fallback": 11000,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 11000
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 38.95720682422891,
+          "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 42.8216819010002,
+          "reference_exact_match": 0.041,
+          "sari": 33.846550546219866,
+          "sari_add": 3.3365378008087485,
+          "sari_keep": 63.027400845510904,
+          "sari_delete": 35.17571299233994,
+          "sari_del_precision_variant": 38.46728264006811,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 1,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.2575454545454545,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0.0012727272727272728
+        },
+        "lengthmatch": {
+          "critical_span_recall": null,
+          "number_recall": 0.8301461645198005,
+          "number_precision": 0.9887262325424869,
+          "number_exact": 0.7941941074523396,
+          "negation_recall": 0.8149273893954745,
+          "lexical_check_passed": 0.9391818181818182,
+          "length_ratio": 1.0041198041990411,
+          "unchanged": 0.37945454545454543,
+          "raw_exact_match": 0.3145454545454546,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 0.875,
+            "p50": 1.0,
+            "p75": 1.0
+          },
+          "raw_exact_copy_rate": 0.3145454545454546,
+          "n": 11000,
+          "rewrite_coverage": 0.6205454545454545,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 2291,
+            "number_precision": 1981,
+            "number_exact": 2308,
+            "negation_recall": 987,
+            "lexical_check_passed": 11000,
+            "length_ratio": 11000,
+            "unchanged": 11000,
+            "raw_exact_match": 11000,
+            "empty_output": 11000,
+            "fallback": 11000,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 11000
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 41.787191289805094,
+          "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 45.389285118165134,
+          "reference_exact_match": 0.04745454545454546,
+          "sari": 31.40466219049541,
+          "sari_add": 2.8781255211434793,
+          "sari_keep": 64.67841909456375,
+          "sari_delete": 26.65744195577901,
+          "sari_del_precision_variant": 38.36786530308791,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 1,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.37945454545454543,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0.0016363636363636363
+        },
+        "random": {
+          "critical_span_recall": null,
+          "number_recall": 0.8849098958658103,
+          "number_precision": 0.9983156881616939,
+          "number_exact": 0.8582642825992151,
+          "negation_recall": 0.9008780817291455,
+          "lexical_check_passed": 0.9612727272727273,
+          "length_ratio": 1.0171802259824791,
+          "unchanged": 0.49936363636363634,
+          "raw_exact_match": 0.4209090909090909,
+          "empty_output": 0,
+          "fallback": 0,
+          "latency_seconds": null,
+          "length_ratio_quantiles": {
+            "p25": 0.9714285714285714,
+            "p50": 1.0,
+            "p75": 1.0
+          },
+          "raw_exact_copy_rate": 0.4209090909090909,
+          "n": 11000,
+          "rewrite_coverage": 0.5006363636363637,
+          "rewritten_critical_span_recall": null,
+          "metric_denominators": {
+            "critical_span_recall": 0,
+            "number_recall": 2291,
+            "number_precision": 2078,
+            "number_exact": 2293,
+            "negation_recall": 987,
+            "lexical_check_passed": 11000,
+            "length_ratio": 11000,
+            "unchanged": 11000,
+            "raw_exact_match": 11000,
+            "empty_output": 11000,
+            "fallback": 11000,
+            "latency_seconds": 0
+          },
+          "critical_annotation_counts": {
+            "unavailable": 11000
+          },
+          "interpretation": "chrF is reference character overlap, not simplicity or semantic factuality. Number/negation loss is a lexical diagnostic, not factual error; valid simplifications may delete details. No human evaluation performed. SARI measures reference-supported edits under the recorded Japanese tokenization; it is not a human readability or factuality score.",
+          "chrf": 44.811454839865725,
+          "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "mean_sentence_chrf": 48.440238100204844,
+          "reference_exact_match": 0.06309090909090909,
+          "sari": 28.45687506567145,
+          "sari_add": 2.376423697350818,
+          "sari_keep": 66.52059178136483,
+          "sari_delete": 16.473609718298704,
+          "sari_del_precision_variant": 38.24615905527006,
+          "sari_signature": {
+            "implementation": "EASSE-corpus",
+            "revision": "6a4352ec299ed03fda8ee45445ca43d9c7673e89",
+            "deletion": "F1",
+            "reference_width": 1,
+            "tokenizer": "fugashi-surface",
+            "fugashi": "1.5.2",
+            "dictionary": "unidic-lite",
+            "dictionary_version": "1.0.8",
+            "normalization": "NFKC, collapsed whitespace; keep punctuation and case"
+          },
+          "copy_rate": 0.49936363636363634,
+          "limit_metadata_coverage": 1.0,
+          "limit_rate": 0.0013636363636363637
+        }
+      },
+      "comparisons": {
+        "joint_minus_plain": {
+          "n_pairs": 11000,
+          "n_groups": 10869,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 5.2129459418835715,
+            "ci95": [
+              4.933612681771854,
+              5.496661182295923
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -5.197437232869355,
+            "ci95": [
+              -5.468004583456657,
+              -4.925607211346326
+            ]
+          }
+        },
+        "joint_minus_lengthmatch": {
+          "n_pairs": 11000,
+          "n_groups": 10869,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 2.441888355724455,
+            "ci95": [
+              2.2006899615968343,
+              2.6747745576205504
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -2.8299844655761817,
+            "ci95": [
+              -3.0552929528050443,
+              -2.5941404771237586
+            ]
+          }
+        },
+        "joint_minus_random": {
+          "n_pairs": 11000,
+          "n_groups": 10869,
+          "seed": 20260925,
+          "n_resamples": 2000,
+          "method": "paired percentile group bootstrap; corpus scores recomputed from additive counts",
+          "sari": {
+            "delta_b_minus_a": 5.389675480548416,
+            "ci95": [
+              5.119887445441547,
+              5.664116064361879
+            ]
+          },
+          "chrf": {
+            "delta_b_minus_a": -5.854248015636813,
+            "ci95": [
+              -6.104810325607764,
+              -5.586868864506007
+            ]
+          }
+        }
+      },
+      "prediction_metadata": {
+        "identity": {
+          "config": {
+            "input": "data/processed/p04/matcha/test.jsonl",
+            "output": "runs/p04/final/matcha/identity.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": null,
+            "variant": "identity",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 11000,
+          "resumed_offset": 0,
+          "this_process_seconds": 0.08116499999596272,
+          "this_process_length_limited": 0,
+          "backend": null
+        },
+        "polite": {
+          "config": {
+            "input": "data/processed/p04/matcha/test.jsonl",
+            "output": "runs/p04/final/matcha/polite.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": null,
+            "variant": "polite",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 11000,
+          "resumed_offset": 0,
+          "this_process_seconds": 0.09761920000164537,
+          "this_process_length_limited": 0,
+          "backend": null
+        },
+        "plain": {
+          "config": {
+            "input": "data/processed/p04/matcha/test.jsonl",
+            "output": "runs/p04/final/matcha/plain.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": "runs/p04/formal/sft-s42/adapter/epoch-1",
+            "variant": "plain",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 11000,
+          "resumed_offset": 0,
+          "this_process_seconds": 3964.8973033,
+          "this_process_length_limited": 44,
+          "backend": {
+            "model_name": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter_path": "runs/p04/formal/sft-s42/adapter/epoch-1",
+            "model_source": {
+              "model": "Qwen/Qwen2.5-1.5B-Instruct",
+              "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+            },
+            "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+            "resolved_revision": null,
+            "device": "cuda",
+            "dtype": "torch.bfloat16",
+            "total_parameters": 1552946688,
+            "context_length": 32768,
+            "max_new_tokens": 256,
+            "temperature": 0,
+            "generation_calls": 688,
+            "generated_sequences": 11000,
+            "input_tokens": 923566,
+            "output_tokens": 276671,
+            "load_seconds": 3.6807989000008092,
+            "generation_seconds": 3959.267961499885
+          }
+        },
+        "joint": {
+          "config": {
+            "input": "data/processed/p04/matcha/test.jsonl",
+            "output": "runs/p04/final/matcha/joint.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": "runs/p04/formal/selection-joint-s42/adapter/epoch-1",
+            "variant": "plain",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 11000,
+          "resumed_offset": 0,
+          "this_process_seconds": 3539.390930399997,
+          "this_process_length_limited": 14,
+          "backend": {
+            "model_name": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter_path": "runs/p04/formal/selection-joint-s42/adapter/epoch-1",
+            "model_source": {
+              "model": "Qwen/Qwen2.5-1.5B-Instruct",
+              "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+            },
+            "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+            "resolved_revision": null,
+            "device": "cuda",
+            "dtype": "torch.bfloat16",
+            "total_parameters": 1552946688,
+            "context_length": 32768,
+            "max_new_tokens": 256,
+            "temperature": 0,
+            "generation_calls": 688,
+            "generated_sequences": 11000,
+            "input_tokens": 923566,
+            "output_tokens": 245381,
+            "load_seconds": 3.7530220999979065,
+            "generation_seconds": 3531.8272894999827
+          }
+        },
+        "lengthmatch": {
+          "config": {
+            "input": "data/processed/p04/matcha/test.jsonl",
+            "output": "runs/p04/final/matcha/lengthmatch.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": "runs/p04/formal/selection-lengthmatch-s42/adapter/epoch-1",
+            "variant": "plain",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 11000,
+          "resumed_offset": 0,
+          "this_process_seconds": 3664.208052599999,
+          "this_process_length_limited": 18,
+          "backend": {
+            "model_name": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter_path": "runs/p04/formal/selection-lengthmatch-s42/adapter/epoch-1",
+            "model_source": {
+              "model": "Qwen/Qwen2.5-1.5B-Instruct",
+              "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+            },
+            "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+            "resolved_revision": null,
+            "device": "cuda",
+            "dtype": "torch.bfloat16",
+            "total_parameters": 1552946688,
+            "context_length": 32768,
+            "max_new_tokens": 256,
+            "temperature": 0,
+            "generation_calls": 688,
+            "generated_sequences": 11000,
+            "input_tokens": 923566,
+            "output_tokens": 254182,
+            "load_seconds": 4.375706800004991,
+            "generation_seconds": 3658.28104480006
+          }
+        },
+        "random": {
+          "config": {
+            "input": "data/processed/p04/matcha/test.jsonl",
+            "output": "runs/p04/final/matcha/random.jsonl",
+            "model": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter": "runs/p04/formal/selection-random-s42/adapter/epoch-1",
+            "variant": "plain",
+            "batch_size": 16,
+            "max_new_tokens": 256,
+            "seed": 42
+          },
+          "n": 11000,
+          "resumed_offset": 0,
+          "this_process_seconds": 2184.7594733000005,
+          "this_process_length_limited": 15,
+          "backend": {
+            "model_name": "weights/Qwen2.5-1.5B-Instruct",
+            "adapter_path": "runs/p04/formal/selection-random-s42/adapter/epoch-1",
+            "model_source": {
+              "model": "Qwen/Qwen2.5-1.5B-Instruct",
+              "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+            },
+            "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+            "resolved_revision": null,
+            "device": "cuda",
+            "dtype": "torch.bfloat16",
+            "total_parameters": 1552946688,
+            "context_length": 32768,
+            "max_new_tokens": 256,
+            "temperature": 0,
+            "generation_calls": 688,
+            "generated_sequences": 11000,
+            "input_tokens": 923566,
+            "output_tokens": 265727,
+            "load_seconds": 4.366198299998359,
+            "generation_seconds": 2181.3077665999663
+          }
+        }
+      }
+    }
+  }
+}

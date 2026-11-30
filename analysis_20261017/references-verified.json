@@ -1,0 +1,727 @@
+[
+  {
+    "key": "alva-manchego-etal-2020-data",
+    "title": "Data-Driven Sentence Simplification: Survey and Benchmark",
+    "authors": "Alva-Manchego, Fernando  and\n      Scarton, Carolina  and\n      Specia, Lucia",
+    "year": "2020",
+    "primary_url": "https://aclanthology.org/2020.cl-1.4/",
+    "metadata_url": "https://aclanthology.org/2020.cl-1.4.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Data-Driven Sentence Simplification: Survey and Benchmark",
+      "author": "Alva-Manchego, Fernando and\nScarton, Carolina and\nSpecia, Lucia",
+      "journal": "Computational Linguistics",
+      "volume": "46",
+      "number": "1",
+      "year": "2020",
+      "address": "Cambridge, MA",
+      "publisher": "MIT Press",
+      "doi": "10.1162/coli\\_a\\_00370",
+      "pages": "135--187"
+    }
+  },
+  {
+    "key": "alva-manchego-etal-2020-asset",
+    "title": "{ASSET}: {A} Dataset for Tuning and Evaluation of Sentence Simplification Models with Multiple Rewriting Transformations",
+    "authors": "Alva-Manchego, Fernando  and\n      Martin, Louis  and\n      Bordes, Antoine  and\n      Scarton, Carolina  and\n      Sagot, Beno{\\^i}t  and\n      Specia, Lucia",
+    "year": "2020",
+    "primary_url": "https://aclanthology.org/2020.acl-main.424/",
+    "metadata_url": "https://aclanthology.org/2020.acl-main.424.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "{ASSET}: {A} Dataset for Tuning and Evaluation of Sentence Simplification Models with Multiple Rewriting Transformations",
+      "author": "Alva-Manchego, Fernando and\nMartin, Louis and\nBordes, Antoine and\nScarton, Carolina and\nSagot, Beno{\\^i}t and\nSpecia, Lucia",
+      "editor": "Jurafsky, Dan and\nChai, Joyce and\nSchluter, Natalie and\nTetreault, Joel",
+      "booktitle": "Proceedings of the 58th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics",
+      "month": "jul",
+      "year": "2020",
+      "address": "Online",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/2020.acl-main.424",
+      "pages": "4668--4679"
+    }
+  },
+  {
+    "key": "nagai-etal-2024-document",
+    "title": "A Document-Level Text Simplification Dataset for {J}apanese",
+    "authors": "Nagai, Yoshinari  and\n      Oka, Teruaki  and\n      Komachi, Mamoru",
+    "year": "2024",
+    "primary_url": "https://aclanthology.org/2024.lrec-main.41/",
+    "metadata_url": "https://aclanthology.org/2024.lrec-main.41.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "A Document-Level Text Simplification Dataset for {J}apanese",
+      "author": "Nagai, Yoshinari and\nOka, Teruaki and\nKomachi, Mamoru",
+      "editor": "Calzolari, Nicoletta and\nKan, Min-Yen and\nHoste, Veronique and\nLenci, Alessandro and\nSakti, Sakriani and\nXue, Nianwen",
+      "booktitle": "Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation ({LREC}-{COLING} 2024)",
+      "month": "may",
+      "year": "2024",
+      "address": "Torino, Italia",
+      "publisher": "ELRA and ICCL",
+      "url": "https://aclanthology.org/2024.lrec-main.41/",
+      "pages": "459--476"
+    }
+  },
+  {
+    "key": "maekawa-etal-2026-parallel",
+    "title": "Parallel Corpus Filtering Based on Semantic Similarity and Surface Dissimilarity for {J}apanese Text Simplification with {LLM}s",
+    "authors": "Maekawa, Daisuke  and\n      Kajiwara, Tomoyuki  and\n      Ninomiya, Takashi",
+    "year": "2026",
+    "primary_url": "https://aclanthology.org/2026.lrec-1.86/",
+    "metadata_url": "https://aclanthology.org/2026.lrec-1.86.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Parallel Corpus Filtering Based on Semantic Similarity and Surface Dissimilarity for {J}apanese Text Simplification with {LLM}s",
+      "author": "Maekawa, Daisuke and\nKajiwara, Tomoyuki and\nNinomiya, Takashi",
+      "editor": "Piperidis, Stelios and\nBel, N{\\'u}ria and\nvan den Heuvel, Henk and\nIde, Nancy and\nKrek, Simon and\nToral, Antonio",
+      "booktitle": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+      "month": "may",
+      "year": "2026",
+      "address": "Palma de Mallorca, Spain",
+      "publisher": "ELRA Language Resource Association",
+      "doi": "10.63317/2o26gctx8fej",
+      "pages": "1110--1116"
+    }
+  },
+  {
+    "key": "yamashita-etal-2026-evaluation",
+    "title": "Evaluation of Document-Level Text Simplification in {J}apanese",
+    "authors": "Yamashita, Iori  and\n      Tanaka, Hikari  and\n      Kiyama, Hajime  and\n      Bian, Kexin  and\n      Chen, Zhousi  and\n      Komachi, Mamoru",
+    "year": "2026",
+    "primary_url": "https://aclanthology.org/2026.lrec-1.85/",
+    "metadata_url": "https://aclanthology.org/2026.lrec-1.85.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Evaluation of Document-Level Text Simplification in {J}apanese",
+      "author": "Yamashita, Iori and\nTanaka, Hikari and\nKiyama, Hajime and\nBian, Kexin and\nChen, Zhousi and\nKomachi, Mamoru",
+      "editor": "Piperidis, Stelios and\nBel, N{\\'u}ria and\nvan den Heuvel, Henk and\nIde, Nancy and\nKrek, Simon and\nToral, Antonio",
+      "booktitle": "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+      "month": "may",
+      "year": "2026",
+      "address": "Palma de Mallorca, Spain",
+      "publisher": "ELRA Language Resource Association",
+      "doi": "10.63317/23krjsuxizo3",
+      "pages": "1092--1109"
+    }
+  },
+  {
+    "key": "hayakawa-etal-2022-jades",
+    "title": "{JADES}: New Text Simplification Dataset in {J}apanese Targeted at Non-Native Speakers",
+    "authors": "Hayakawa, Akio  and\n      Kajiwara, Tomoyuki  and\n      Ouchi, Hiroki  and\n      Watanabe, Taro",
+    "year": "2022",
+    "primary_url": "https://aclanthology.org/2022.tsar-1.17/",
+    "metadata_url": "https://aclanthology.org/2022.tsar-1.17.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "{JADES}: New Text Simplification Dataset in {J}apanese Targeted at Non-Native Speakers",
+      "author": "Hayakawa, Akio and\nKajiwara, Tomoyuki and\nOuchi, Hiroki and\nWatanabe, Taro",
+      "editor": "{\\v{S}}tajner, Sanja and\nSaggion, Horacio and\nFerr{\\'e}s, Daniel and\nShardlow, Matthew and\nSheang, Kim Cheng and\nNorth, Kai and\nZampieri, Marcos and\nXu, Wei",
+      "booktitle": "Proceedings of the Workshop on Text Simplification, Accessibility, and Readability ({TSAR}-2022)",
+      "month": "dec",
+      "year": "2022",
+      "address": "Abu Dhabi, United Arab Emirates (Virtual)",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/2022.tsar-1.17",
+      "pages": "179--187"
+    }
+  },
+  {
+    "key": "horiguchi-etal-2024-evaluation",
+    "title": "Evaluation Dataset for {J}apanese Medical Text Simplification",
+    "authors": "Horiguchi, Koki  and\n      Kajiwara, Tomoyuki  and\n      Arase, Yuki  and\n      Ninomiya, Takashi",
+    "year": "2024",
+    "primary_url": "https://aclanthology.org/2024.naacl-srw.23/",
+    "metadata_url": "https://aclanthology.org/2024.naacl-srw.23.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Evaluation Dataset for {J}apanese Medical Text Simplification",
+      "author": "Horiguchi, Koki and\nKajiwara, Tomoyuki and\nArase, Yuki and\nNinomiya, Takashi",
+      "editor": "Cao, Yang (Trista) and\nPapadimitriou, Isabel and\nOvalle, Anaelia and\nZampieri, Marcos and\nFerraro, Francis and\nSwayamdipta, Swabha",
+      "booktitle": "Proceedings of the 2024 Conference of the {N}orth {A}merican Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies (Volume 4: Student Research Workshop)",
+      "month": "jun",
+      "year": "2024",
+      "address": "Mexico City, Mexico",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/2024.naacl-srw.23",
+      "pages": "219--225"
+    }
+  },
+  {
+    "key": "kodaira-etal-2016-controlled",
+    "title": "Controlled and Balanced Dataset for {J}apanese Lexical Simplification",
+    "authors": "Kodaira, Tomonori  and\n      Kajiwara, Tomoyuki  and\n      Komachi, Mamoru",
+    "year": "2016",
+    "primary_url": "https://aclanthology.org/P16-3001/",
+    "metadata_url": "https://aclanthology.org/P16-3001.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Controlled and Balanced Dataset for {J}apanese Lexical Simplification",
+      "author": "Kodaira, Tomonori and\nKajiwara, Tomoyuki and\nKomachi, Mamoru",
+      "editor": "He, He and\nLei, Tao and\nRoberts, Will",
+      "booktitle": "Proceedings of the {ACL} 2016 Student Research Workshop",
+      "month": "aug",
+      "year": "2016",
+      "address": "Berlin, Germany",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/P16-3001",
+      "pages": "1--7"
+    }
+  },
+  {
+    "key": "nishihara-kajiwara-2020-word",
+    "title": "Word Complexity Estimation for {J}apanese Lexical Simplification",
+    "authors": "Nishihara, Daiki  and\n      Kajiwara, Tomoyuki",
+    "year": "2020",
+    "primary_url": "https://aclanthology.org/2020.lrec-1.381/",
+    "metadata_url": "https://aclanthology.org/2020.lrec-1.381.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Word Complexity Estimation for {J}apanese Lexical Simplification",
+      "author": "Nishihara, Daiki and\nKajiwara, Tomoyuki",
+      "editor": "Calzolari, Nicoletta and\nB{\\'e}chet, Fr{\\'e}d{\\'e}ric and\nBlache, Philippe and\nChoukri, Khalid and\nCieri, Christopher and\nDeclerck, Thierry and\nGoggi, Sara and\nIsahara, Hitoshi and\nMaegaard, Bente and\nMariani, Joseph and\nMazo, H{\\'e}l{\\`e}ne and\nMoreno, Asuncion and\nOdijk, Jan and\nPiperidis, Stelios",
+      "booktitle": "Proceedings of the Twelfth Language Resources and Evaluation Conference",
+      "month": "may",
+      "year": "2020",
+      "address": "Marseille, France",
+      "publisher": "European Language Resources Association",
+      "url": "https://aclanthology.org/2020.lrec-1.381/",
+      "pages": "3114--3120",
+      "language": "eng",
+      "ISBN": "979-10-95546-34-4"
+    }
+  },
+  {
+    "key": "kajiwara-komachi-2016-building",
+    "title": "Building a Monolingual Parallel Corpus for Text Simplification Using Sentence Similarity Based on Alignment between Word Embeddings",
+    "authors": "Kajiwara, Tomoyuki  and\n      Komachi, Mamoru",
+    "year": "2016",
+    "primary_url": "https://aclanthology.org/C16-1109/",
+    "metadata_url": "https://aclanthology.org/C16-1109.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Building a Monolingual Parallel Corpus for Text Simplification Using Sentence Similarity Based on Alignment between Word Embeddings",
+      "author": "Kajiwara, Tomoyuki and\nKomachi, Mamoru",
+      "editor": "Matsumoto, Yuji and\nPrasad, Rashmi",
+      "booktitle": "Proceedings of {COLING} 2016, the 26th International Conference on Computational Linguistics: Technical Papers",
+      "month": "dec",
+      "year": "2016",
+      "address": "Osaka, Japan",
+      "publisher": "The COLING 2016 Organizing Committee",
+      "url": "https://aclanthology.org/C16-1109/",
+      "pages": "1147--1158"
+    }
+  },
+  {
+    "key": "hatagaki-etal-2022-parallel",
+    "title": "Parallel Corpus Filtering for {J}apanese Text Simplification",
+    "authors": "Hatagaki, Koki  and\n      Kajiwara, Tomoyuki  and\n      Ninomiya, Takashi",
+    "year": "2022",
+    "primary_url": "https://aclanthology.org/2022.tsar-1.2/",
+    "metadata_url": "https://aclanthology.org/2022.tsar-1.2.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Parallel Corpus Filtering for {J}apanese Text Simplification",
+      "author": "Hatagaki, Koki and\nKajiwara, Tomoyuki and\nNinomiya, Takashi",
+      "editor": "{\\v{S}}tajner, Sanja and\nSaggion, Horacio and\nFerr{\\'e}s, Daniel and\nShardlow, Matthew and\nSheang, Kim Cheng and\nNorth, Kai and\nZampieri, Marcos and\nXu, Wei",
+      "booktitle": "Proceedings of the Workshop on Text Simplification, Accessibility, and Readability ({TSAR}-2022)",
+      "month": "dec",
+      "year": "2022",
+      "address": "Abu Dhabi, United Arab Emirates (Virtual)",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/2022.tsar-1.2",
+      "pages": "12--18"
+    }
+  },
+  {
+    "key": "martin-etal-2020-controllable",
+    "title": "Controllable Sentence Simplification",
+    "authors": "Martin, Louis  and\n      de la Clergerie, {\\'E}ric  and\n      Sagot, Beno{\\^i}t  and\n      Bordes, Antoine",
+    "year": "2020",
+    "primary_url": "https://aclanthology.org/2020.lrec-1.577/",
+    "metadata_url": "https://aclanthology.org/2020.lrec-1.577.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Controllable Sentence Simplification",
+      "author": "Martin, Louis and\nde la Clergerie, {\\'E}ric and\nSagot, Beno{\\^i}t and\nBordes, Antoine",
+      "editor": "Calzolari, Nicoletta and\nB{\\'e}chet, Fr{\\'e}d{\\'e}ric and\nBlache, Philippe and\nChoukri, Khalid and\nCieri, Christopher and\nDeclerck, Thierry and\nGoggi, Sara and\nIsahara, Hitoshi and\nMaegaard, Bente and\nMariani, Joseph and\nMazo, H{\\'e}l{\\`e}ne and\nMoreno, Asuncion and\nOdijk, Jan and\nPiperidis, Stelios",
+      "booktitle": "Proceedings of the Twelfth Language Resources and Evaluation Conference",
+      "month": "may",
+      "year": "2020",
+      "address": "Marseille, France",
+      "publisher": "European Language Resources Association",
+      "url": "https://aclanthology.org/2020.lrec-1.577/",
+      "pages": "4689--4698",
+      "language": "eng",
+      "ISBN": "979-10-95546-34-4"
+    }
+  },
+  {
+    "key": "dong-etal-2019-editnts",
+    "title": "{E}dit{NTS}: An Neural Programmer-Interpreter Model for Sentence Simplification through Explicit Editing",
+    "authors": "Dong, Yue  and\n      Li, Zichao  and\n      Rezagholizadeh, Mehdi  and\n      Cheung, Jackie Chi Kit",
+    "year": "2019",
+    "primary_url": "https://aclanthology.org/P19-1331/",
+    "metadata_url": "https://aclanthology.org/P19-1331.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "{E}dit{NTS}: An Neural Programmer-Interpreter Model for Sentence Simplification through Explicit Editing",
+      "author": "Dong, Yue and\nLi, Zichao and\nRezagholizadeh, Mehdi and\nCheung, Jackie Chi Kit",
+      "editor": "Korhonen, Anna and\nTraum, David and\nM{\\`a}rquez, Llu{\\'i}s",
+      "booktitle": "Proceedings of the 57th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics",
+      "month": "jul",
+      "year": "2019",
+      "address": "Florence, Italy",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/P19-1331",
+      "pages": "3393--3402"
+    }
+  },
+  {
+    "key": "xu-etal-2016-optimizing",
+    "title": "Optimizing Statistical Machine Translation for Text Simplification",
+    "authors": "Xu, Wei  and\n      Napoles, Courtney  and\n      Pavlick, Ellie  and\n      Chen, Quanze  and\n      Callison-Burch, Chris",
+    "year": "2016",
+    "primary_url": "https://aclanthology.org/Q16-1029/",
+    "metadata_url": "https://aclanthology.org/Q16-1029.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Optimizing Statistical Machine Translation for Text Simplification",
+      "author": "Xu, Wei and\nNapoles, Courtney and\nPavlick, Ellie and\nChen, Quanze and\nCallison-Burch, Chris",
+      "editor": "Lee, Lillian and\nJohnson, Mark and\nToutanova, Kristina",
+      "journal": "Transactions of the Association for Computational Linguistics",
+      "volume": "4",
+      "year": "2016",
+      "address": "Cambridge, MA",
+      "publisher": "MIT Press",
+      "doi": "10.1162/tacl\\_a\\_00107",
+      "pages": "401--415"
+    }
+  },
+  {
+    "key": "popovic-2015-chrf",
+    "title": "chr{F}: character n-gram {F}-score for automatic {MT} evaluation",
+    "authors": "Popovi{\\'c}, Maja",
+    "year": "2015",
+    "primary_url": "https://aclanthology.org/W15-3049/",
+    "metadata_url": "https://aclanthology.org/W15-3049.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "chr{F}: character n-gram {F}-score for automatic {MT} evaluation",
+      "author": "Popovi{\\'c}, Maja",
+      "editor": "Bojar, Ond{\\v{r}}ej and\nChatterjee, Rajan and\nFedermann, Christian and\nHaddow, Barry and\nHokamp, Chris and\nHuck, Matthias and\nLogacheva, Varvara and\nPecina, Pavel",
+      "booktitle": "Proceedings of the Tenth Workshop on Statistical Machine Translation",
+      "month": "sep",
+      "year": "2015",
+      "address": "Lisbon, Portugal",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/W15-3049",
+      "pages": "392--395"
+    }
+  },
+  {
+    "key": "sulem-etal-2018-bleu",
+    "title": "{BLEU} is Not Suitable for the Evaluation of Text Simplification",
+    "authors": "Sulem, Elior  and\n      Abend, Omri  and\n      Rappoport, Ari",
+    "year": "2018",
+    "primary_url": "https://aclanthology.org/D18-1081/",
+    "metadata_url": "https://aclanthology.org/D18-1081.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "{BLEU} is Not Suitable for the Evaluation of Text Simplification",
+      "author": "Sulem, Elior and\nAbend, Omri and\nRappoport, Ari",
+      "editor": "Riloff, Ellen and\nChiang, David and\nHockenmaier, Julia and\nTsujii, Jun{'}ichi",
+      "booktitle": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing",
+      "month": "oct # \"-\" # nov",
+      "year": "2018",
+      "address": "Brussels, Belgium",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/D18-1081",
+      "pages": "738--744"
+    }
+  },
+  {
+    "key": "alva-manchego-etal-2021-un",
+    "title": "The (Un)Suitability of Automatic Evaluation Metrics for Text Simplification",
+    "authors": "Alva-Manchego, Fernando  and\n      Scarton, Carolina  and\n      Specia, Lucia",
+    "year": "2021",
+    "primary_url": "https://aclanthology.org/2021.cl-4.28/",
+    "metadata_url": "https://aclanthology.org/2021.cl-4.28.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "The (Un)Suitability of Automatic Evaluation Metrics for Text Simplification",
+      "author": "Alva-Manchego, Fernando and\nScarton, Carolina and\nSpecia, Lucia",
+      "journal": "Computational Linguistics",
+      "volume": "47",
+      "number": "4",
+      "month": "dec",
+      "year": "2021",
+      "address": "Cambridge, MA",
+      "publisher": "MIT Press",
+      "doi": "10.1162/coli\\_a\\_00418",
+      "pages": "861--889"
+    }
+  },
+  {
+    "key": "maddela-etal-2023-lens",
+    "title": "{LENS}: A Learnable Evaluation Metric for Text Simplification",
+    "authors": "Maddela, Mounica  and\n      Dou, Yao  and\n      Heineman, David  and\n      Xu, Wei",
+    "year": "2023",
+    "primary_url": "https://aclanthology.org/2023.acl-long.905/",
+    "metadata_url": "https://aclanthology.org/2023.acl-long.905.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "{LENS}: A Learnable Evaluation Metric for Text Simplification",
+      "author": "Maddela, Mounica and\nDou, Yao and\nHeineman, David and\nXu, Wei",
+      "editor": "Rogers, Anna and\nBoyd-Graber, Jordan and\nOkazaki, Naoaki",
+      "booktitle": "Proceedings of the 61st Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+      "month": "jul",
+      "year": "2023",
+      "address": "Toronto, Canada",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/2023.acl-long.905",
+      "pages": "16383--16408"
+    }
+  },
+  {
+    "key": "devaraj-etal-2022-evaluating",
+    "title": "Evaluating Factuality in Text Simplification",
+    "authors": "Devaraj, Ashwin  and\n      Sheffield, William  and\n      Wallace, Byron  and\n      Li, Junyi Jessy",
+    "year": "2022",
+    "primary_url": "https://aclanthology.org/2022.acl-long.506/",
+    "metadata_url": "https://aclanthology.org/2022.acl-long.506.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Evaluating Factuality in Text Simplification",
+      "author": "Devaraj, Ashwin and\nSheffield, William and\nWallace, Byron and\nLi, Junyi Jessy",
+      "editor": "Muresan, Smaranda and\nNakov, Preslav and\nVillavicencio, Aline",
+      "booktitle": "Proceedings of the 60th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+      "month": "may",
+      "year": "2022",
+      "address": "Dublin, Ireland",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/2022.acl-long.506",
+      "pages": "7331--7345"
+    }
+  },
+  {
+    "key": "feng-etal-2022-language",
+    "title": "Language-agnostic {BERT} Sentence Embedding",
+    "authors": "Feng, Fangxiaoyu  and\n      Yang, Yinfei  and\n      Cer, Daniel  and\n      Arivazhagan, Naveen  and\n      Wang, Wei",
+    "year": "2022",
+    "primary_url": "https://aclanthology.org/2022.acl-long.62/",
+    "metadata_url": "https://aclanthology.org/2022.acl-long.62.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "Language-agnostic {BERT} Sentence Embedding",
+      "author": "Feng, Fangxiaoyu and\nYang, Yinfei and\nCer, Daniel and\nArivazhagan, Naveen and\nWang, Wei",
+      "editor": "Muresan, Smaranda and\nNakov, Preslav and\nVillavicencio, Aline",
+      "booktitle": "Proceedings of the 60th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+      "month": "may",
+      "year": "2022",
+      "address": "Dublin, Ireland",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/2022.acl-long.62",
+      "pages": "878--891"
+    }
+  },
+  {
+    "key": "papineni-etal-2002-bleu",
+    "title": "{B}leu: a Method for Automatic Evaluation of Machine Translation",
+    "authors": "Papineni, Kishore  and\n      Roukos, Salim  and\n      Ward, Todd  and\n      Zhu, Wei-Jing",
+    "year": "2002",
+    "primary_url": "https://aclanthology.org/P02-1040/",
+    "metadata_url": "https://aclanthology.org/P02-1040.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "{B}leu: a Method for Automatic Evaluation of Machine Translation",
+      "author": "Papineni, Kishore and\nRoukos, Salim and\nWard, Todd and\nZhu, Wei-Jing",
+      "editor": "Isabelle, Pierre and\nCharniak, Eugene and\nLin, Dekang",
+      "booktitle": "Proceedings of the 40th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics",
+      "month": "jul",
+      "year": "2002",
+      "address": "Philadelphia, Pennsylvania, USA",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.3115/1073083.1073135",
+      "pages": "311--318"
+    }
+  },
+  {
+    "key": "post-2018-call",
+    "title": "A Call for Clarity in Reporting {BLEU} Scores",
+    "authors": "Post, Matt",
+    "year": "2018",
+    "primary_url": "https://aclanthology.org/W18-6319/",
+    "metadata_url": "https://aclanthology.org/W18-6319.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "A Call for Clarity in Reporting {BLEU} Scores",
+      "author": "Post, Matt",
+      "editor": "Bojar, Ond{\\v{r}}ej and\nChatterjee, Rajen and\nFedermann, Christian and\nFishel, Mark and\nGraham, Yvette and\nHaddow, Barry and\nHuck, Matthias and\nYepes, Antonio Jimeno and\nKoehn, Philipp and\nMonz, Christof and\nNegri, Matteo and\nN{\\'e}v{\\'e}ol, Aur{\\'e}lie and\nNeves, Mariana and\nPost, Matt and\nSpecia, Lucia and\nTurchi, Marco and\nVerspoor, Karin",
+      "booktitle": "Proceedings of the Third Conference on Machine Translation: Research Papers",
+      "month": "oct",
+      "year": "2018",
+      "address": "Brussels, Belgium",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/W18-6319",
+      "pages": "186--191"
+    }
+  },
+  {
+    "key": "alva-manchego-etal-2019-easse",
+    "title": "{EASSE}: Easier Automatic Sentence Simplification Evaluation",
+    "authors": "Alva-Manchego, Fernando  and\n      Martin, Louis  and\n      Scarton, Carolina  and\n      Specia, Lucia",
+    "year": "2019",
+    "primary_url": "https://aclanthology.org/D19-3009/",
+    "metadata_url": "https://aclanthology.org/D19-3009.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": {
+      "title": "{EASSE}: Easier Automatic Sentence Simplification Evaluation",
+      "author": "Alva-Manchego, Fernando and\nMartin, Louis and\nScarton, Carolina and\nSpecia, Lucia",
+      "editor": "Pad{\\'o}, Sebastian and\nHuang, Ruihong",
+      "booktitle": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing ({EMNLP}-{IJCNLP}): System Demonstrations",
+      "month": "nov",
+      "year": "2019",
+      "address": "Hong Kong, China",
+      "publisher": "Association for Computational Linguistics",
+      "doi": "10.18653/v1/D19-3009",
+      "pages": "49--54"
+    }
+  },
+  {
+    "key": "narayan-gardent-2014-hybrid",
+    "title": "Hybrid Simplification using Deep Semantics and Machine Translation",
+    "authors": "Narayan, Shashi  and\n      Gardent, Claire",
+    "year": "2014",
+    "primary_url": "https://aclanthology.org/P14-1041/",
+    "metadata_url": "https://aclanthology.org/P14-1041.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "zhang-lapata-2017-sentence",
+    "title": "Sentence Simplification with Deep Reinforcement Learning",
+    "authors": "Zhang, Xingxing  and\n      Lapata, Mirella",
+    "year": "2017",
+    "primary_url": "https://aclanthology.org/D17-1062/",
+    "metadata_url": "https://aclanthology.org/D17-1062.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "nisioi-etal-2017-exploring",
+    "title": "Exploring Neural Text Simplification Models",
+    "authors": "Nisioi, Sergiu  and\n      {\\v{S}}tajner, Sanja  and\n      Ponzetto, Simone Paolo  and\n      Dinu, Liviu P.",
+    "year": "2017",
+    "primary_url": "https://aclanthology.org/P17-2014/",
+    "metadata_url": "https://aclanthology.org/P17-2014.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "martin-etal-2022-muss",
+    "title": "{MUSS}: Multilingual Unsupervised Sentence Simplification by Mining Paraphrases",
+    "authors": "Martin, Louis  and\n      Fan, Angela  and\n      de la Clergerie, {\\'E}ric  and\n      Bordes, Antoine  and\n      Sagot, Beno{\\^i}t",
+    "year": "2022",
+    "primary_url": "https://aclanthology.org/2022.lrec-1.176/",
+    "metadata_url": "https://aclanthology.org/2022.lrec-1.176.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "agrawal-carpuat-2019-controlling",
+    "title": "Controlling Text Complexity in Neural Machine Translation",
+    "authors": "Agrawal, Sweta  and\n      Carpuat, Marine",
+    "year": "2019",
+    "primary_url": "https://aclanthology.org/D19-1166/",
+    "metadata_url": "https://aclanthology.org/D19-1166.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "scarton-etal-2018-professionally",
+    "title": "Text Simplification from Professionally Produced Corpora",
+    "authors": "Scarton, Carolina  and\n      Paetzold, Gustavo  and\n      Specia, Lucia",
+    "year": "2018",
+    "primary_url": "https://aclanthology.org/L18-1553/",
+    "metadata_url": "https://aclanthology.org/L18-1553.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "xu-etal-2015-problems",
+    "title": "Problems in Current Text Simplification Research: New Data Can Help",
+    "authors": "Xu, Wei  and\n      Callison-Burch, Chris  and\n      Napoles, Courtney",
+    "year": "2015",
+    "primary_url": "https://aclanthology.org/Q15-1021/",
+    "metadata_url": "https://aclanthology.org/Q15-1021.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "moore-lewis-2010-intelligent",
+    "title": "Intelligent Selection of Language Model Training Data",
+    "authors": "Moore, Robert C.  and\n      Lewis, William",
+    "year": "2010",
+    "primary_url": "https://aclanthology.org/P10-2041/",
+    "metadata_url": "https://aclanthology.org/P10-2041.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "axelrod-etal-2011-domain",
+    "title": "Domain Adaptation via Pseudo In-Domain Data Selection",
+    "authors": "Axelrod, Amittai  and\n      He, Xiaodong  and\n      Gao, Jianfeng",
+    "year": "2011",
+    "primary_url": "https://aclanthology.org/D11-1033/",
+    "metadata_url": "https://aclanthology.org/D11-1033.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "scialom-etal-2021-questeval",
+    "title": "{Q}uest{E}val: Summarization Asks for Fact-based Evaluation",
+    "authors": "Scialom, Thomas  and\n      Dray, Paul-Alexis  and\n      Lamprier, Sylvain  and\n      Piwowarski, Benjamin  and\n      Staiano, Jacopo  and\n      Wang, Alex  and\n      Gallinari, Patrick",
+    "year": "2021",
+    "primary_url": "https://aclanthology.org/2021.emnlp-main.529/",
+    "metadata_url": "https://aclanthology.org/2021.emnlp-main.529.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "howcroft-etal-2020-twenty",
+    "title": "Twenty Years of Confusion in Human Evaluation: {NLG} Needs Evaluation Sheets and Standardised Definitions",
+    "authors": "Howcroft, David M.  and\n      Belz, Anya  and\n      Clinciu, Miruna-Adriana  and\n      Gkatzia, Dimitra  and\n      Hasan, Sadid A.  and\n      Mahamood, Saad  and\n      Mille, Simon  and\n      van Miltenburg, Emiel  and\n      Santhanam, Sashank  and\n      Rieser, Verena",
+    "year": "2020",
+    "primary_url": "https://aclanthology.org/2020.inlg-1.23/",
+    "metadata_url": "https://aclanthology.org/2020.inlg-1.23.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "van-der-lee-etal-2019-best",
+    "title": "Best practices for the human evaluation of automatically generated text",
+    "authors": "van der Lee, Chris  and\n      Gatt, Albert  and\n      van Miltenburg, Emiel  and\n      Wubben, Sander  and\n      Krahmer, Emiel",
+    "year": "2019",
+    "primary_url": "https://aclanthology.org/W19-8643/",
+    "metadata_url": "https://aclanthology.org/W19-8643.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "sulem-etal-2018-simple",
+    "title": "Simple and Effective Text Simplification Using Semantic and Neural Methods",
+    "authors": "Sulem, Elior  and\n      Abend, Omri  and\n      Rappoport, Ari",
+    "year": "2018",
+    "primary_url": "https://aclanthology.org/P18-1016/",
+    "metadata_url": "https://aclanthology.org/P18-1016.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "vasquez-etal-2021-investigating",
+    "title": "Investigating Text Simplification Evaluation",
+    "authors": "V{\\'a}squez-Rodr{\\'i}guez, Laura  and\n      Shardlow, Matthew  and\n      Przyby{\\l}a, Piotr  and\n      Ananiadou, Sophia",
+    "year": "2021",
+    "primary_url": "https://aclanthology.org/2021.findings-acl.77/",
+    "metadata_url": "https://aclanthology.org/2021.findings-acl.77.bib",
+    "status": "canonical publisher BibTeX retrieved",
+    "previous": null
+  },
+  {
+    "key": "miyata-etal-2024-matcha",
+    "title": "MATCHA: Parallel Corpus for Japanese Text Simplification Based on Professionally Simplified Articles",
+    "authors": "Miyata, Rina and Koretaka, Hyuga and Yamauchi, Hiroki and Yanamoto, Daiki and Kajiwara, Tomoyuki and Ninomiya, Takashi and Nishiwaki, Yasuhiro",
+    "year": "2024",
+    "primary_url": "https://www.jstage.jst.go.jp/article/jnlp/31/2/31_590/_article/-char/en",
+    "metadata_url": "https://api.crossref.org/works/10.5715/jnlp.31.590",
+    "status": "DOI registered metadata retrieved",
+    "previous": {
+      "title": "MATCHA: Parallel Corpus for Japanese Text Simplification Based on Professionally Simplified Articles",
+      "author": "Miyata, Rina and Koretaka, Hyuga and Yamauchi, Hiroki and Yanamoto, Daiki and Kajiwara, Tomoyuki and Ninomiya, Takashi and Nishiwaki, Yasuhiro",
+      "journal": "Journal of Natural Language Processing",
+      "volume": "31",
+      "number": "2",
+      "pages": "590--609",
+      "year": "2024",
+      "doi": "10.5715/jnlp.31.590"
+    }
+  },
+  {
+    "key": "efron-tibshirani-1986-bootstrap",
+    "title": "Bootstrap Methods for Standard Errors, Confidence Intervals, and Other Measures of Statistical Accuracy",
+    "authors": "Efron, B. and Tibshirani, R.",
+    "year": "1986",
+    "primary_url": "https://projecteuclid.org/journals/statistical-science/volume-1/issue-1/Bootstrap-Methods-for-Standard-Errors-Confidence-Intervals-and-Other-Measures/10.1214/ss/1177013815.full",
+    "metadata_url": "https://api.crossref.org/works/10.1214/ss/1177013815",
+    "status": "DOI registered metadata retrieved",
+    "previous": null
+  },
+  {
+    "key": "cohen-1968-weighted",
+    "title": "Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit.",
+    "authors": "Cohen, Jacob",
+    "year": "1968",
+    "primary_url": "https://psycnet.apa.org/doi/10.1037/h0026256",
+    "metadata_url": "https://api.crossref.org/works/10.1037/h0026256",
+    "status": "DOI registered metadata retrieved",
+    "previous": null
+  },
+  {
+    "key": "hu-etal-2022-lora",
+    "title": "{LoRA}: Low-Rank Adaptation of Large Language Models",
+    "authors": "Hu, Edward J. and Shen, Yelong and Wallis, Phillip and Allen-Zhu, Zeyuan and Li, Yuanzhi and Wang, Shean and Wang, Lu and Chen, Weizhu",
+    "year": "2022",
+    "primary_url": "https://iclr.cc/virtual/2022/poster/6319",
+    "metadata_url": "https://iclr.cc/virtual/2022/poster/6319",
+    "status": "official conference/arXiv record retrieved; conference year confirmed",
+    "previous": {
+      "title": "{LoRA}: Low-Rank Adaptation of Large Language Models",
+      "author": "Hu, Edward J. and Shen, Yelong and Wallis, Phillip and Allen-Zhu, Zeyuan and Li, Yuanzhi and Wang, Shean and Wang, Lu and Chen, Weizhu",
+      "booktitle": "International Conference on Learning Representations",
+      "year": "2022",
+      "url": "https://arxiv.org/abs/2106.09685"
+    }
+  },
+  {
+    "key": "zhang-etal-2020-bertscore",
+    "title": "{BERTScore}: Evaluating Text Generation with {BERT}",
+    "authors": "Zhang, Tianyi and Kishore, Varsha and Wu, Felix and Weinberger, Kilian Q. and Artzi, Yoav",
+    "year": "2020",
+    "primary_url": "https://arxiv.org/abs/1904.09675",
+    "metadata_url": "https://arxiv.org/abs/1904.09675",
+    "status": "official conference/arXiv record retrieved; conference year confirmed",
+    "previous": {
+      "title": "{BERTScore}: Evaluating Text Generation with {BERT}",
+      "author": "Zhang, Tianyi and Kishore, Varsha and Wu, Felix and Weinberger, Kilian Q. and Artzi, Yoav",
+      "booktitle": "International Conference on Learning Representations",
+      "year": "2020",
+      "url": "https://arxiv.org/abs/1904.09675"
+    }
+  },
+  {
+    "key": "qwen-2024-model",
+    "title": "{Qwen2.5-1.5B-Instruct} model card",
+    "authors": "{Qwen Team}",
+    "year": "2024",
+    "primary_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
+    "metadata_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
+    "status": "official conference or model page retrieved",
+    "previous": {
+      "author": "{Qwen Team}",
+      "title": "{Qwen2.5-1.5B-Instruct} model card",
+      "year": "2024",
+      "howpublished": "Official model documentation",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct"
+    }
+  },
+  {
+    "key": "zhou-etal-2023-lima",
+    "title": "LIMA: Less Is More for Alignment",
+    "authors": "Zhou, Chunting and Liu, Pengfei and Xu, Puxin and Iyer, Srinivasan and Sun, Jiao and Mao, Yuning and Ma, Xuezhe and Efrat, Avia and Yu, Ping and YU, LILI and Zhang, Susan and Ghosh, Gargi and Lewis, Mike and Zettlemoyer, Luke and Levy, Omer",
+    "year": "2023",
+    "primary_url": "https://papers.nips.cc/paper_files/paper/2023/hash/ac662d74829e4407ce1d126477f4a03a-Abstract-Conference.html",
+    "metadata_url": "https://papers.nips.cc/paper_files/paper/2023/file/ac662d74829e4407ce1d126477f4a03a-Bibtex-Conference.bib",
+    "status": "canonical conference BibTeX retrieved",
+    "previous": null
+  }
+]

@@ -1,0 +1,136 @@
+{
+  "source_groups": 3358,
+  "joint_groups": 1679,
+  "matched_groups": 1679,
+  "random_groups": 1679,
+  "output_rows": 45700,
+  "expert_ratings": 720,
+  "transitions": [
+    {
+      "domain": "jados",
+      "matched_category": "Copy",
+      "joint_category": "Copy",
+      "n": 0,
+      "percent": 0.0
+    },
+    {
+      "domain": "jados",
+      "matched_category": "Copy",
+      "joint_category": "Shorter rewrite",
+      "n": 0,
+      "percent": 0.0
+    },
+    {
+      "domain": "jados",
+      "matched_category": "Copy",
+      "joint_category": "Other rewrite",
+      "n": 1,
+      "percent": 0.2352941176470588
+    },
+    {
+      "domain": "jados",
+      "matched_category": "Shorter rewrite",
+      "joint_category": "Copy",
+      "n": 0,
+      "percent": 0.0
+    },
+    {
+      "domain": "jados",
+      "matched_category": "Shorter rewrite",
+      "joint_category": "Shorter rewrite",
+      "n": 259,
+      "percent": 60.94117647058823
+    },
+    {
+      "domain": "jados",
+      "matched_category": "Shorter rewrite",
+      "joint_category": "Other rewrite",
+      "n": 19,
+      "percent": 4.470588235294118
+    },
+    {
+      "domain": "jados",
+      "matched_category": "Other rewrite",
+      "joint_category": "Copy",
+      "n": 0,
+      "percent": 0.0
+    },
+    {
+      "domain": "jados",
+      "matched_category": "Other rewrite",
+      "joint_category": "Shorter rewrite",
+      "n": 61,
+      "percent": 14.352941176470587
+    },
+    {
+      "domain": "jados",
+      "matched_category": "Other rewrite",
+      "joint_category": "Other rewrite",
+      "n": 85,
+      "percent": 20.0
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Copy",
+      "joint_category": "Copy",
+      "n": 2633,
+      "percent": 23.936363636363637
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Copy",
+      "joint_category": "Shorter rewrite",
+      "n": 1131,
+      "percent": 10.281818181818183
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Copy",
+      "joint_category": "Other rewrite",
+      "n": 410,
+      "percent": 3.727272727272727
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Shorter rewrite",
+      "joint_category": "Copy",
+      "n": 174,
+      "percent": 1.5818181818181818
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Shorter rewrite",
+      "joint_category": "Shorter rewrite",
+      "n": 3664,
+      "percent": 33.30909090909091
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Shorter rewrite",
+      "joint_category": "Other rewrite",
+      "n": 288,
+      "percent": 2.618181818181818
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Other rewrite",
+      "joint_category": "Copy",
+      "n": 26,
+      "percent": 0.2363636363636364
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Other rewrite",
+      "joint_category": "Shorter rewrite",
+      "n": 319,
+      "percent": 2.9000000000000004
+    },
+    {
+      "domain": "matcha",
+      "matched_category": "Other rewrite",
+      "joint_category": "Other rewrite",
+      "n": 2355,
+      "percent": 21.409090909090907
+    }
+  ]
+}

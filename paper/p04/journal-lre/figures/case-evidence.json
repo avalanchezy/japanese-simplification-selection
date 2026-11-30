@@ -1,0 +1,442 @@
+{
+  "purpose": "exact figure/case evidence, no new experiment or resampling",
+  "training_seed": 42,
+  "rating_paths": [
+    "runs/p04/final-human/expert-confirmed-20260926/normalized-records.jsonl",
+    "runs/p04/final-human/additional-v2-20260926/normalized-additional-records.jsonl"
+  ],
+  "cases": [
+    {
+      "source_id": "matcha:8628",
+      "domain": "matcha",
+      "source": "販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。",
+      "references": [
+        "お店では、秩父銘仙の布や服、コースターなどを買うことができます。"
+      ],
+      "source_path": "data/processed/p04/matcha/test.jsonl",
+      "source_provenance": {
+        "dataset": "MATCHA",
+        "version": "aa39ff6ae98f58c4af6cf2ff3cf73dc8307e7581",
+        "line": 8628,
+        "license": "CC-BY-NC-SA-4.0"
+      },
+      "selection_note": "Illustrative, selected for a legible contrast; not a representative estimate.",
+      "methods": {
+        "plain": {
+          "output": "販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。",
+          "prediction_path": "runs/p04/final/matcha/plain.jsonl",
+          "record_id": "F129",
+          "scores_by_rater": {
+            "R01": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R02": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R03": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R04": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            }
+          },
+          "mean_scores": {
+            "A": 2.0,
+            "B": 2.0,
+            "C": 5.0,
+            "D": 0.0,
+            "E": 5.0
+          }
+        },
+        "lengthmatch": {
+          "output": "販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。",
+          "prediction_path": "runs/p04/final/matcha/lengthmatch.jsonl",
+          "record_id": "F100",
+          "scores_by_rater": {
+            "R01": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R02": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R03": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R04": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            }
+          },
+          "mean_scores": {
+            "A": 2.0,
+            "B": 2.0,
+            "C": 5.0,
+            "D": 0.0,
+            "E": 5.0
+          }
+        },
+        "joint": {
+          "output": "販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入できます。",
+          "prediction_path": "runs/p04/final/matcha/joint.jsonl",
+          "record_id": "F061",
+          "scores_by_rater": {
+            "R01": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R02": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 1,
+              "E": 5
+            },
+            "R03": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 2,
+              "E": 5
+            },
+            "R04": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 2,
+              "E": 5
+            }
+          },
+          "mean_scores": {
+            "A": 2.0,
+            "B": 2.0,
+            "C": 5.0,
+            "D": 1.25,
+            "E": 5.0
+          }
+        }
+      }
+    },
+    {
+      "source_id": "jados:ベーカーストリート・アンド・ウォータールー鉄道:s2",
+      "domain": "jados",
+      "source": "チューブと呼ばれる断面の小さなトンネルを使用した地下鉄の一路線で、ベーカールー・チューブ（英語：Bakerloo tube）とも呼ばれた。",
+      "references": [
+        "チューブと呼ばれる断面の小さなトンネルを使用した地下鉄の一路線です。"
+      ],
+      "source_path": "data/processed/p04/segments/test.jsonl",
+      "source_provenance": {
+        "dataset": "JADOS-Wikipedia",
+        "version": "0.1.3",
+        "official_split": "test",
+        "license": "CC-BY-SA-4.0"
+      },
+      "selection_note": "Illustrative, selected for a legible contrast; not a representative estimate.",
+      "methods": {
+        "plain": {
+          "output": "ベーカールー・チューブとも呼ばれた。",
+          "prediction_path": "runs/p04/final/jados/plain.jsonl",
+          "record_id": "F048",
+          "scores_by_rater": {
+            "R01": {
+              "A": 1,
+              "B": 0,
+              "C": 2,
+              "D": 0,
+              "E": 3
+            },
+            "R02": {
+              "A": 2,
+              "B": 0,
+              "C": 2,
+              "D": 0,
+              "E": 2
+            },
+            "R03": {
+              "A": 2,
+              "B": 1,
+              "C": 3,
+              "D": 2,
+              "E": 4
+            },
+            "R04": {
+              "A": 2,
+              "B": 1,
+              "C": 3,
+              "D": 2,
+              "E": 4
+            }
+          },
+          "mean_scores": {
+            "A": 1.75,
+            "B": 0.5,
+            "C": 2.5,
+            "D": 1.0,
+            "E": 3.25
+          }
+        },
+        "lengthmatch": {
+          "output": "ベーカールー・チューブとも呼ばれていました。",
+          "prediction_path": "runs/p04/final/jados/lengthmatch.jsonl",
+          "record_id": "F139",
+          "scores_by_rater": {
+            "R01": {
+              "A": 1,
+              "B": 0,
+              "C": 2,
+              "D": 0,
+              "E": 3
+            },
+            "R02": {
+              "A": 2,
+              "B": 0,
+              "C": 2,
+              "D": 0,
+              "E": 2
+            },
+            "R03": {
+              "A": 2,
+              "B": 1,
+              "C": 3,
+              "D": 2,
+              "E": 4
+            },
+            "R04": {
+              "A": 2,
+              "B": 1,
+              "C": 3,
+              "D": 2,
+              "E": 4
+            }
+          },
+          "mean_scores": {
+            "A": 1.75,
+            "B": 0.5,
+            "C": 2.5,
+            "D": 1.0,
+            "E": 3.25
+          }
+        },
+        "joint": {
+          "output": "ベーカールー・チューブとも呼ばれた地下鉄の一路線です。",
+          "prediction_path": "runs/p04/final/jados/joint.jsonl",
+          "record_id": "F168",
+          "scores_by_rater": {
+            "R01": {
+              "A": 2,
+              "B": 1,
+              "C": 5,
+              "D": 1,
+              "E": 5
+            },
+            "R02": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 2,
+              "E": 5
+            },
+            "R03": {
+              "A": 2,
+              "B": 1,
+              "C": 4,
+              "D": 2,
+              "E": 5
+            },
+            "R04": {
+              "A": 2,
+              "B": 2,
+              "C": 4,
+              "D": 2,
+              "E": 5
+            }
+          },
+          "mean_scores": {
+            "A": 2.0,
+            "B": 1.5,
+            "C": 4.5,
+            "D": 1.75,
+            "E": 5.0
+          }
+        }
+      }
+    },
+    {
+      "source_id": "jados:福岡県西方沖地震:s3",
+      "domain": "jados",
+      "source": "福岡市および志摩町・前原市（現・糸島市）と周辺市町村を中心に被害が発生した。",
+      "references": [
+        "福岡市および現・糸島市と周辺市町村を中心に被害が発生しました。"
+      ],
+      "source_path": "data/processed/p04/segments/test.jsonl",
+      "source_provenance": {
+        "dataset": "JADOS-Wikipedia",
+        "version": "0.1.3",
+        "official_split": "test",
+        "license": "CC-BY-SA-4.0"
+      },
+      "selection_note": "Illustrative, selected for a legible contrast; not a representative estimate.",
+      "methods": {
+        "plain": {
+          "output": "福岡市および志摩町・前原市（現・糸島市）と周辺市町村を中心に被害が発生しました。",
+          "prediction_path": "runs/p04/final/jados/plain.jsonl",
+          "record_id": "F084",
+          "scores_by_rater": {
+            "R01": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R02": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R03": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R04": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            }
+          },
+          "mean_scores": {
+            "A": 2.0,
+            "B": 2.0,
+            "C": 5.0,
+            "D": 0.0,
+            "E": 5.0
+          }
+        },
+        "lengthmatch": {
+          "output": "福岡市および志摩町・前原市と周辺市町村を中心に被害が発生しました。",
+          "prediction_path": "runs/p04/final/jados/lengthmatch.jsonl",
+          "record_id": "F033",
+          "scores_by_rater": {
+            "R01": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R02": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R03": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 1,
+              "E": 5
+            },
+            "R04": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 1,
+              "E": 5
+            }
+          },
+          "mean_scores": {
+            "A": 2.0,
+            "B": 2.0,
+            "C": 5.0,
+            "D": 0.5,
+            "E": 5.0
+          }
+        },
+        "joint": {
+          "output": "福岡市および周辺市町村を中心に被害が発生しました。",
+          "prediction_path": "runs/p04/final/jados/joint.jsonl",
+          "record_id": "F165",
+          "scores_by_rater": {
+            "R01": {
+              "A": 2,
+              "B": 1,
+              "C": 5,
+              "D": 0,
+              "E": 5
+            },
+            "R02": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 1,
+              "E": 5
+            },
+            "R03": {
+              "A": 2,
+              "B": 1,
+              "C": 5,
+              "D": 2,
+              "E": 5
+            },
+            "R04": {
+              "A": 2,
+              "B": 2,
+              "C": 5,
+              "D": 2,
+              "E": 5
+            }
+          },
+          "mean_scores": {
+            "A": 2.0,
+            "B": 1.5,
+            "C": 5.0,
+            "D": 1.25,
+            "E": 5.0
+          }
+        }
+      }
+    }
+  ]
+}

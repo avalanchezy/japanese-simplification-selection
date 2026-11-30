@@ -1,0 +1,17 @@
+{
+  "config": {
+    "input": "data/processed/p04/matcha/test.jsonl",
+    "output": "runs/p04/final/matcha/identity.jsonl",
+    "model": "weights/Qwen2.5-1.5B-Instruct",
+    "adapter": null,
+    "variant": "identity",
+    "batch_size": 16,
+    "max_new_tokens": 256,
+    "seed": 42
+  },
+  "n": 11000,
+  "resumed_offset": 0,
+  "this_process_seconds": 0.08116499999596272,
+  "this_process_length_limited": 0,
+  "backend": null
+}

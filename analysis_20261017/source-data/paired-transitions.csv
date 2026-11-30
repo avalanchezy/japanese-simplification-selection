@@ -1,0 +1,19 @@
+domain,matched_category,joint_category,n,percent
+jados,Copy,Copy,0,0.0
+jados,Copy,Shorter rewrite,0,0.0
+jados,Copy,Other rewrite,1,0.2352941176470588
+jados,Shorter rewrite,Copy,0,0.0
+jados,Shorter rewrite,Shorter rewrite,259,60.94117647058823
+jados,Shorter rewrite,Other rewrite,19,4.470588235294118
+jados,Other rewrite,Copy,0,0.0
+jados,Other rewrite,Shorter rewrite,61,14.352941176470587
+jados,Other rewrite,Other rewrite,85,20.0
+matcha,Copy,Copy,2633,23.936363636363637
+matcha,Copy,Shorter rewrite,1131,10.281818181818183
+matcha,Copy,Other rewrite,410,3.727272727272727
+matcha,Shorter rewrite,Copy,174,1.5818181818181818
+matcha,Shorter rewrite,Shorter rewrite,3664,33.30909090909091
+matcha,Shorter rewrite,Other rewrite,288,2.618181818181818
+matcha,Other rewrite,Copy,26,0.2363636363636364
+matcha,Other rewrite,Shorter rewrite,319,2.9000000000000004
+matcha,Other rewrite,Other rewrite,2355,21.409090909090907

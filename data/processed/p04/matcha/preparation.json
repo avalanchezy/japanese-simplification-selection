@@ -1,0 +1,23 @@
+{
+  "n": 11000,
+  "source_groups": 10869,
+  "raw_lines": 16000,
+  "tags": {
+    "Align\t1-1\t[title]": 162,
+    "Align\t1-1\t[subtitle]": 963,
+    "Align\t1-1\t[subsubtitle]": 528,
+    "Align\t1-2\t[subtitle]": 2,
+    "Align\t2-1\t[subtitle]": 2,
+    "Align\t1-1\t[body]": 8041,
+    "Align\t1-2\t[body]": 1106,
+    "Align\t1-3\t[body]": 147,
+    "Align\t1-4\t[body]": 13,
+    "Align\t2-1\t[body]": 25,
+    "Align\t1-5\t[body]": 4,
+    "Align\t3-1\t[body]": 4,
+    "Align\t4-1\t[body]": 1,
+    "Align\t1-6\t[body]": 2
+  },
+  "use": "External test only, no fitting or threshold selection",
+  "limitation": "Original article IDs unavailable; exact-source grouping does not ensure independent articles"
+}

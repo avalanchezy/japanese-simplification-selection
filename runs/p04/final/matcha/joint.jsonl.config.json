@@ -1,0 +1,10 @@
+{
+  "input": "data/processed/p04/matcha/test.jsonl",
+  "output": "runs/p04/final/matcha/joint.jsonl",
+  "model": "weights/Qwen2.5-1.5B-Instruct",
+  "adapter": "runs/p04/formal/selection-joint-s42/adapter/epoch-1",
+  "variant": "plain",
+  "batch_size": 16,
+  "max_new_tokens": 256,
+  "seed": 42
+}

@@ -1,0 +1,17 @@
+{
+  "config": {
+    "input": "data/processed/p04/segments/test.jsonl",
+    "output": "runs/p04/final/jados/polite.jsonl",
+    "model": "weights/Qwen2.5-1.5B-Instruct",
+    "adapter": null,
+    "variant": "polite",
+    "batch_size": 16,
+    "max_new_tokens": 256,
+    "seed": 42
+  },
+  "n": 425,
+  "resumed_offset": 0,
+  "this_process_seconds": 0.005160599997907411,
+  "this_process_length_limited": 0,
+  "backend": null
+}

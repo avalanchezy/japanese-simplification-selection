@@ -1,0 +1,144 @@
+﻿key,title,authors,year,primary_url,metadata_url,status
+alva-manchego-etal-2020-data,Data-Driven Sentence Simplification: Survey and Benchmark,"Alva-Manchego, Fernando  and
+      Scarton, Carolina  and
+      Specia, Lucia",2020,https://aclanthology.org/2020.cl-1.4/,https://aclanthology.org/2020.cl-1.4.bib,canonical publisher BibTeX retrieved
+alva-manchego-etal-2020-asset,{ASSET}: {A} Dataset for Tuning and Evaluation of Sentence Simplification Models with Multiple Rewriting Transformations,"Alva-Manchego, Fernando  and
+      Martin, Louis  and
+      Bordes, Antoine  and
+      Scarton, Carolina  and
+      Sagot, Beno{\^i}t  and
+      Specia, Lucia",2020,https://aclanthology.org/2020.acl-main.424/,https://aclanthology.org/2020.acl-main.424.bib,canonical publisher BibTeX retrieved
+nagai-etal-2024-document,A Document-Level Text Simplification Dataset for {J}apanese,"Nagai, Yoshinari  and
+      Oka, Teruaki  and
+      Komachi, Mamoru",2024,https://aclanthology.org/2024.lrec-main.41/,https://aclanthology.org/2024.lrec-main.41.bib,canonical publisher BibTeX retrieved
+maekawa-etal-2026-parallel,Parallel Corpus Filtering Based on Semantic Similarity and Surface Dissimilarity for {J}apanese Text Simplification with {LLM}s,"Maekawa, Daisuke  and
+      Kajiwara, Tomoyuki  and
+      Ninomiya, Takashi",2026,https://aclanthology.org/2026.lrec-1.86/,https://aclanthology.org/2026.lrec-1.86.bib,canonical publisher BibTeX retrieved
+yamashita-etal-2026-evaluation,Evaluation of Document-Level Text Simplification in {J}apanese,"Yamashita, Iori  and
+      Tanaka, Hikari  and
+      Kiyama, Hajime  and
+      Bian, Kexin  and
+      Chen, Zhousi  and
+      Komachi, Mamoru",2026,https://aclanthology.org/2026.lrec-1.85/,https://aclanthology.org/2026.lrec-1.85.bib,canonical publisher BibTeX retrieved
+hayakawa-etal-2022-jades,{JADES}: New Text Simplification Dataset in {J}apanese Targeted at Non-Native Speakers,"Hayakawa, Akio  and
+      Kajiwara, Tomoyuki  and
+      Ouchi, Hiroki  and
+      Watanabe, Taro",2022,https://aclanthology.org/2022.tsar-1.17/,https://aclanthology.org/2022.tsar-1.17.bib,canonical publisher BibTeX retrieved
+horiguchi-etal-2024-evaluation,Evaluation Dataset for {J}apanese Medical Text Simplification,"Horiguchi, Koki  and
+      Kajiwara, Tomoyuki  and
+      Arase, Yuki  and
+      Ninomiya, Takashi",2024,https://aclanthology.org/2024.naacl-srw.23/,https://aclanthology.org/2024.naacl-srw.23.bib,canonical publisher BibTeX retrieved
+kodaira-etal-2016-controlled,Controlled and Balanced Dataset for {J}apanese Lexical Simplification,"Kodaira, Tomonori  and
+      Kajiwara, Tomoyuki  and
+      Komachi, Mamoru",2016,https://aclanthology.org/P16-3001/,https://aclanthology.org/P16-3001.bib,canonical publisher BibTeX retrieved
+nishihara-kajiwara-2020-word,Word Complexity Estimation for {J}apanese Lexical Simplification,"Nishihara, Daiki  and
+      Kajiwara, Tomoyuki",2020,https://aclanthology.org/2020.lrec-1.381/,https://aclanthology.org/2020.lrec-1.381.bib,canonical publisher BibTeX retrieved
+kajiwara-komachi-2016-building,Building a Monolingual Parallel Corpus for Text Simplification Using Sentence Similarity Based on Alignment between Word Embeddings,"Kajiwara, Tomoyuki  and
+      Komachi, Mamoru",2016,https://aclanthology.org/C16-1109/,https://aclanthology.org/C16-1109.bib,canonical publisher BibTeX retrieved
+hatagaki-etal-2022-parallel,Parallel Corpus Filtering for {J}apanese Text Simplification,"Hatagaki, Koki  and
+      Kajiwara, Tomoyuki  and
+      Ninomiya, Takashi",2022,https://aclanthology.org/2022.tsar-1.2/,https://aclanthology.org/2022.tsar-1.2.bib,canonical publisher BibTeX retrieved
+martin-etal-2020-controllable,Controllable Sentence Simplification,"Martin, Louis  and
+      de la Clergerie, {\'E}ric  and
+      Sagot, Beno{\^i}t  and
+      Bordes, Antoine",2020,https://aclanthology.org/2020.lrec-1.577/,https://aclanthology.org/2020.lrec-1.577.bib,canonical publisher BibTeX retrieved
+dong-etal-2019-editnts,{E}dit{NTS}: An Neural Programmer-Interpreter Model for Sentence Simplification through Explicit Editing,"Dong, Yue  and
+      Li, Zichao  and
+      Rezagholizadeh, Mehdi  and
+      Cheung, Jackie Chi Kit",2019,https://aclanthology.org/P19-1331/,https://aclanthology.org/P19-1331.bib,canonical publisher BibTeX retrieved
+xu-etal-2016-optimizing,Optimizing Statistical Machine Translation for Text Simplification,"Xu, Wei  and
+      Napoles, Courtney  and
+      Pavlick, Ellie  and
+      Chen, Quanze  and
+      Callison-Burch, Chris",2016,https://aclanthology.org/Q16-1029/,https://aclanthology.org/Q16-1029.bib,canonical publisher BibTeX retrieved
+popovic-2015-chrf,chr{F}: character n-gram {F}-score for automatic {MT} evaluation,"Popovi{\'c}, Maja",2015,https://aclanthology.org/W15-3049/,https://aclanthology.org/W15-3049.bib,canonical publisher BibTeX retrieved
+sulem-etal-2018-bleu,{BLEU} is Not Suitable for the Evaluation of Text Simplification,"Sulem, Elior  and
+      Abend, Omri  and
+      Rappoport, Ari",2018,https://aclanthology.org/D18-1081/,https://aclanthology.org/D18-1081.bib,canonical publisher BibTeX retrieved
+alva-manchego-etal-2021-un,The (Un)Suitability of Automatic Evaluation Metrics for Text Simplification,"Alva-Manchego, Fernando  and
+      Scarton, Carolina  and
+      Specia, Lucia",2021,https://aclanthology.org/2021.cl-4.28/,https://aclanthology.org/2021.cl-4.28.bib,canonical publisher BibTeX retrieved
+maddela-etal-2023-lens,{LENS}: A Learnable Evaluation Metric for Text Simplification,"Maddela, Mounica  and
+      Dou, Yao  and
+      Heineman, David  and
+      Xu, Wei",2023,https://aclanthology.org/2023.acl-long.905/,https://aclanthology.org/2023.acl-long.905.bib,canonical publisher BibTeX retrieved
+devaraj-etal-2022-evaluating,Evaluating Factuality in Text Simplification,"Devaraj, Ashwin  and
+      Sheffield, William  and
+      Wallace, Byron  and
+      Li, Junyi Jessy",2022,https://aclanthology.org/2022.acl-long.506/,https://aclanthology.org/2022.acl-long.506.bib,canonical publisher BibTeX retrieved
+feng-etal-2022-language,Language-agnostic {BERT} Sentence Embedding,"Feng, Fangxiaoyu  and
+      Yang, Yinfei  and
+      Cer, Daniel  and
+      Arivazhagan, Naveen  and
+      Wang, Wei",2022,https://aclanthology.org/2022.acl-long.62/,https://aclanthology.org/2022.acl-long.62.bib,canonical publisher BibTeX retrieved
+papineni-etal-2002-bleu,{B}leu: a Method for Automatic Evaluation of Machine Translation,"Papineni, Kishore  and
+      Roukos, Salim  and
+      Ward, Todd  and
+      Zhu, Wei-Jing",2002,https://aclanthology.org/P02-1040/,https://aclanthology.org/P02-1040.bib,canonical publisher BibTeX retrieved
+post-2018-call,A Call for Clarity in Reporting {BLEU} Scores,"Post, Matt",2018,https://aclanthology.org/W18-6319/,https://aclanthology.org/W18-6319.bib,canonical publisher BibTeX retrieved
+alva-manchego-etal-2019-easse,{EASSE}: Easier Automatic Sentence Simplification Evaluation,"Alva-Manchego, Fernando  and
+      Martin, Louis  and
+      Scarton, Carolina  and
+      Specia, Lucia",2019,https://aclanthology.org/D19-3009/,https://aclanthology.org/D19-3009.bib,canonical publisher BibTeX retrieved
+narayan-gardent-2014-hybrid,Hybrid Simplification using Deep Semantics and Machine Translation,"Narayan, Shashi  and
+      Gardent, Claire",2014,https://aclanthology.org/P14-1041/,https://aclanthology.org/P14-1041.bib,canonical publisher BibTeX retrieved
+zhang-lapata-2017-sentence,Sentence Simplification with Deep Reinforcement Learning,"Zhang, Xingxing  and
+      Lapata, Mirella",2017,https://aclanthology.org/D17-1062/,https://aclanthology.org/D17-1062.bib,canonical publisher BibTeX retrieved
+nisioi-etal-2017-exploring,Exploring Neural Text Simplification Models,"Nisioi, Sergiu  and
+      {\v{S}}tajner, Sanja  and
+      Ponzetto, Simone Paolo  and
+      Dinu, Liviu P.",2017,https://aclanthology.org/P17-2014/,https://aclanthology.org/P17-2014.bib,canonical publisher BibTeX retrieved
+martin-etal-2022-muss,{MUSS}: Multilingual Unsupervised Sentence Simplification by Mining Paraphrases,"Martin, Louis  and
+      Fan, Angela  and
+      de la Clergerie, {\'E}ric  and
+      Bordes, Antoine  and
+      Sagot, Beno{\^i}t",2022,https://aclanthology.org/2022.lrec-1.176/,https://aclanthology.org/2022.lrec-1.176.bib,canonical publisher BibTeX retrieved
+agrawal-carpuat-2019-controlling,Controlling Text Complexity in Neural Machine Translation,"Agrawal, Sweta  and
+      Carpuat, Marine",2019,https://aclanthology.org/D19-1166/,https://aclanthology.org/D19-1166.bib,canonical publisher BibTeX retrieved
+scarton-etal-2018-professionally,Text Simplification from Professionally Produced Corpora,"Scarton, Carolina  and
+      Paetzold, Gustavo  and
+      Specia, Lucia",2018,https://aclanthology.org/L18-1553/,https://aclanthology.org/L18-1553.bib,canonical publisher BibTeX retrieved
+xu-etal-2015-problems,Problems in Current Text Simplification Research: New Data Can Help,"Xu, Wei  and
+      Callison-Burch, Chris  and
+      Napoles, Courtney",2015,https://aclanthology.org/Q15-1021/,https://aclanthology.org/Q15-1021.bib,canonical publisher BibTeX retrieved
+moore-lewis-2010-intelligent,Intelligent Selection of Language Model Training Data,"Moore, Robert C.  and
+      Lewis, William",2010,https://aclanthology.org/P10-2041/,https://aclanthology.org/P10-2041.bib,canonical publisher BibTeX retrieved
+axelrod-etal-2011-domain,Domain Adaptation via Pseudo In-Domain Data Selection,"Axelrod, Amittai  and
+      He, Xiaodong  and
+      Gao, Jianfeng",2011,https://aclanthology.org/D11-1033/,https://aclanthology.org/D11-1033.bib,canonical publisher BibTeX retrieved
+scialom-etal-2021-questeval,{Q}uest{E}val: Summarization Asks for Fact-based Evaluation,"Scialom, Thomas  and
+      Dray, Paul-Alexis  and
+      Lamprier, Sylvain  and
+      Piwowarski, Benjamin  and
+      Staiano, Jacopo  and
+      Wang, Alex  and
+      Gallinari, Patrick",2021,https://aclanthology.org/2021.emnlp-main.529/,https://aclanthology.org/2021.emnlp-main.529.bib,canonical publisher BibTeX retrieved
+howcroft-etal-2020-twenty,Twenty Years of Confusion in Human Evaluation: {NLG} Needs Evaluation Sheets and Standardised Definitions,"Howcroft, David M.  and
+      Belz, Anya  and
+      Clinciu, Miruna-Adriana  and
+      Gkatzia, Dimitra  and
+      Hasan, Sadid A.  and
+      Mahamood, Saad  and
+      Mille, Simon  and
+      van Miltenburg, Emiel  and
+      Santhanam, Sashank  and
+      Rieser, Verena",2020,https://aclanthology.org/2020.inlg-1.23/,https://aclanthology.org/2020.inlg-1.23.bib,canonical publisher BibTeX retrieved
+van-der-lee-etal-2019-best,Best practices for the human evaluation of automatically generated text,"van der Lee, Chris  and
+      Gatt, Albert  and
+      van Miltenburg, Emiel  and
+      Wubben, Sander  and
+      Krahmer, Emiel",2019,https://aclanthology.org/W19-8643/,https://aclanthology.org/W19-8643.bib,canonical publisher BibTeX retrieved
+sulem-etal-2018-simple,Simple and Effective Text Simplification Using Semantic and Neural Methods,"Sulem, Elior  and
+      Abend, Omri  and
+      Rappoport, Ari",2018,https://aclanthology.org/P18-1016/,https://aclanthology.org/P18-1016.bib,canonical publisher BibTeX retrieved
+vasquez-etal-2021-investigating,Investigating Text Simplification Evaluation,"V{\'a}squez-Rodr{\'i}guez, Laura  and
+      Shardlow, Matthew  and
+      Przyby{\l}a, Piotr  and
+      Ananiadou, Sophia",2021,https://aclanthology.org/2021.findings-acl.77/,https://aclanthology.org/2021.findings-acl.77.bib,canonical publisher BibTeX retrieved
+miyata-etal-2024-matcha,MATCHA: Parallel Corpus for Japanese Text Simplification Based on Professionally Simplified Articles,"Miyata, Rina and Koretaka, Hyuga and Yamauchi, Hiroki and Yanamoto, Daiki and Kajiwara, Tomoyuki and Ninomiya, Takashi and Nishiwaki, Yasuhiro",2024,https://www.jstage.jst.go.jp/article/jnlp/31/2/31_590/_article/-char/en,https://api.crossref.org/works/10.5715/jnlp.31.590,DOI registered metadata retrieved
+efron-tibshirani-1986-bootstrap,"Bootstrap Methods for Standard Errors, Confidence Intervals, and Other Measures of Statistical Accuracy","Efron, B. and Tibshirani, R.",1986,https://projecteuclid.org/journals/statistical-science/volume-1/issue-1/Bootstrap-Methods-for-Standard-Errors-Confidence-Intervals-and-Other-Measures/10.1214/ss/1177013815.full,https://api.crossref.org/works/10.1214/ss/1177013815,DOI registered metadata retrieved
+cohen-1968-weighted,Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit.,"Cohen, Jacob",1968,https://psycnet.apa.org/doi/10.1037/h0026256,https://api.crossref.org/works/10.1037/h0026256,DOI registered metadata retrieved
+hu-etal-2022-lora,{LoRA}: Low-Rank Adaptation of Large Language Models,"Hu, Edward J. and Shen, Yelong and Wallis, Phillip and Allen-Zhu, Zeyuan and Li, Yuanzhi and Wang, Shean and Wang, Lu and Chen, Weizhu",2022,https://iclr.cc/virtual/2022/poster/6319,https://iclr.cc/virtual/2022/poster/6319,official conference/arXiv record retrieved; conference year confirmed
+zhang-etal-2020-bertscore,{BERTScore}: Evaluating Text Generation with {BERT},"Zhang, Tianyi and Kishore, Varsha and Wu, Felix and Weinberger, Kilian Q. and Artzi, Yoav",2020,https://arxiv.org/abs/1904.09675,https://arxiv.org/abs/1904.09675,official conference/arXiv record retrieved; conference year confirmed
+qwen-2024-model,{Qwen2.5-1.5B-Instruct} model card,{Qwen Team},2024,https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct,https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct,official conference or model page retrieved
+zhou-etal-2023-lima,LIMA: Less Is More for Alignment,"Zhou, Chunting and Liu, Pengfei and Xu, Puxin and Iyer, Srinivasan and Sun, Jiao and Mao, Yuning and Ma, Xuezhe and Efrat, Avia and Yu, Ping and YU, LILI and Zhang, Susan and Ghosh, Gargi and Lewis, Mike and Zettlemoyer, Luke and Levy, Omer",2023,https://papers.nips.cc/paper_files/paper/2023/hash/ac662d74829e4407ce1d126477f4a03a-Abstract-Conference.html,https://papers.nips.cc/paper_files/paper/2023/file/ac662d74829e4407ce1d126477f4a03a-Bibtex-Conference.bib,canonical conference BibTeX retrieved

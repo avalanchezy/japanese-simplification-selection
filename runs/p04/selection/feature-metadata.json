@@ -1,0 +1,52 @@
+{
+  "created_utc": "2026-09-25T11:25:58.713325+00:00",
+  "stage": "full_train_features",
+  "source_path": "data/processed/p04/segments/train.jsonl",
+  "source_groups": 3358,
+  "reference_pairs": 4508,
+  "unique_train_texts": 7858,
+  "encoded_texts": 7858,
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "batch_size": 8,
+  "max_sequence_length": 256,
+  "embedding_shape": [
+    7858,
+    768
+  ],
+  "norm_min": 0.9999998211860657,
+  "norm_max": 1.0000001192092896,
+  "all_finite": true,
+  "texts_over_limit": 2,
+  "maximum_untruncated_tokens": 292,
+  "model_load_seconds": 7.782784499999252,
+  "encoding_seconds": 191.6861112000006,
+  "texts_per_second": 40.9941020286084,
+  "model": {
+    "model": "sentence-transformers/LaBSE",
+    "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+    "license": "apache-2.0",
+    "license_declared_in": "https://huggingface.co/sentence-transformers/LaBSE/blob/836121a0533e5664b21c7aacc5d22951f2b8b25b/README.md",
+    "license_text_url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "license_note": "Repository declares Apache-2.0 in model card; LICENSE text copied from the canonical Apache URL."
+  },
+  "embedding_pipeline": "raw text.strip -> official tokenizer -> final CLS -> Dense+tanh -> L2",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "safetensors": "0.7.0",
+    "sacrebleu": "2.5.1",
+    "fugashi": "1.5.2",
+    "unidic-lite": "1.0.8"
+  },
+  "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:none|smooth:exp|version:2.5.1",
+  "bleu_direction": "complex source as hypothesis; simple training reference as reference",
+  "bleu_normalization": "NFKC; collapsed whitespace; fugashi surface; punctuation and case retained",
+  "aggregation": "arithmetic mean of per-reference cosine, BLEU and Q separately; Q is computed before averaging",
+  "joint_formula": "sqrt((1-cosine)^2 + sentence_bleu_0_to_1^2)",
+  "pair_features": "runs/p04/selection/pair-features.jsonl",
+  "group_features": "runs/p04/selection/group-features.jsonl",
+  "source_reference_pairs_over_limit": 2,
+  "bleu_range": "0 to 1; floating roundoff clipped at endpoints"
+}

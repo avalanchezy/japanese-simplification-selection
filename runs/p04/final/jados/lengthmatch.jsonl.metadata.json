@@ -1,0 +1,38 @@
+{
+  "config": {
+    "input": "data/processed/p04/segments/test.jsonl",
+    "output": "runs/p04/final/jados/lengthmatch.jsonl",
+    "model": "weights/Qwen2.5-1.5B-Instruct",
+    "adapter": "runs/p04/formal/selection-lengthmatch-s42/adapter/epoch-1",
+    "variant": "plain",
+    "batch_size": 16,
+    "max_new_tokens": 256,
+    "seed": 42
+  },
+  "n": 425,
+  "resumed_offset": 0,
+  "this_process_seconds": 121.71517209999729,
+  "this_process_length_limited": 0,
+  "backend": {
+    "model_name": "weights/Qwen2.5-1.5B-Instruct",
+    "adapter_path": "runs/p04/formal/selection-lengthmatch-s42/adapter/epoch-1",
+    "model_source": {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    },
+    "requested_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "resolved_revision": null,
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "total_parameters": 1552946688,
+    "context_length": 32768,
+    "max_new_tokens": 256,
+    "temperature": 0,
+    "generation_calls": 27,
+    "generated_sequences": 425,
+    "input_tokens": 46060,
+    "output_tokens": 15264,
+    "load_seconds": 3.1923969000054058,
+    "generation_seconds": 121.54254339997715
+  }
+}

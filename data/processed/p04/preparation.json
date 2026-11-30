@@ -1,0 +1,41 @@
+{
+  "documents": {
+    "train": 1555,
+    "valid": 195,
+    "test": 194
+  },
+  "segments_before_overlap_filter": {
+    "train": 3362,
+    "valid": 401,
+    "test": 425
+  },
+  "excluded": {
+    "summary_annotation": 1658,
+    "title": 2230,
+    "shared_target": 2490,
+    "deleted": 9822,
+    "section_heading": 124
+  },
+  "protocol": "E/S only; no title, section heading, shared target, or annotation with extractive summarization; allow 1:N split; no gold-derived preservation conditions.",
+  "segments": {
+    "test": 425,
+    "valid": 401,
+    "train": 3358
+  },
+  "segment_reference_counts": {
+    "test": 578,
+    "valid": 542,
+    "train": 4508
+  },
+  "segment_article_counts": {
+    "test": 123,
+    "valid": 119,
+    "train": 986
+  },
+  "removed_overlap_counts": {
+    "train": 4
+  },
+  "segment_split_audit": [],
+  "external_exclusion": "All MATCHA source/reference rows, including Partial",
+  "document_protocol_note": "Official documents preserved without segment exclusion; full-document training needs its own leakage audit before use."
+}

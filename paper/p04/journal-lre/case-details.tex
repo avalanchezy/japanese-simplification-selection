@@ -1,0 +1,25 @@
+\section{Exact Text and Provenance of Illustrative Examples}
+\label{app:cases}
+
+The two examples in Section~\ref{sec:examples} come from the frozen assessment sample. The accompanying \texttt{cases.json} retains their exact source and reference text, prediction paths, blinded record IDs, and the four experts' raw scores. Each text below is reproduced from that record without rewriting the model output.
+
+\subsection{MATCHA: Local Syntactic Compression}
+\noindent\textbf{Source ID.} matcha:8628\par
+\noindent\textbf{Source.} 販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。\par
+\noindent\textbf{Reference.} お店では、秩父銘仙の布や服、コースターなどを買うことができます。\par
+\noindent\textbf{Full SFT (F129).} 販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。\par
+\noindent\textbf{Matched (F100).} 販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入することができます。\par
+\noindent\textbf{Joint (F061).} 販売ブースでは、秩父銘仙の布地や衣服、コースターなどを購入できます。\par
+
+The source record is \path{data/processed/p04/matcha/test.jsonl}. The corresponding outputs are in \path{runs/p04/final/matcha/plain.jsonl}, \path{runs/p04/final/matcha/lengthmatch.jsonl}, and \path{runs/p04/final/matcha/joint.jsonl}, addressed by the source ID above. The source provenance identifies MATCHA revision \texttt{aa39ff6ae98f58c4af6cf2ff3cf73dc8307e7581}, original line 8628, under CC-BY-NC-SA-4.0.
+
+\subsection{JADOS: Retaining the Railway-Line Proposition}
+\noindent\textbf{Source ID.} jados:ベーカーストリート・アンド・ウォータールー鉄道:s2\par
+\noindent\textbf{Source.} チューブと呼ばれる断面の小さなトンネルを使用した地下鉄の一路線で、ベーカールー・チューブ（英語：Bakerloo tube）とも呼ばれた。\par
+\noindent\textbf{Reference.} チューブと呼ばれる断面の小さなトンネルを使用した地下鉄の一路線です。\par
+\noindent\textbf{Full SFT (F048).} ベーカールー・チューブとも呼ばれた。\par
+\noindent\textbf{Matched (F139).} ベーカールー・チューブとも呼ばれていました。\par
+\noindent\textbf{Joint (F168).} ベーカールー・チューブとも呼ばれた地下鉄の一路線です。\par
+
+The source record is \path{data/processed/p04/segments/test.jsonl}. The corresponding outputs are in \path{runs/p04/final/jados/plain.jsonl}, \path{runs/p04/final/jados/lengthmatch.jsonl}, and \path{runs/p04/final/jados/joint.jsonl}, addressed by the source ID above. The source provenance identifies JADOS-Wikipedia version 0.1.3, official test split, under CC-BY-SA-4.0.
+

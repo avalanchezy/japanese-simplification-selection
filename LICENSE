@@ -1,0 +1,55 @@
+Component-Level License Notice
+==============================
+
+Repository: https://github.com/avalanchezy/japanese-simplification-selection
+Associated Article: "Data-Efficient Japanese Simplification: Controlled Selection
+and Cross-Domain Evaluation" (Huiqin Tang and Yi Zhu)
+
+This repository combines original software, documentation, and evaluation records
+authored by Huiqin Tang and Yi Zhu with third-party software and derivatives of
+public Japanese simplification corpora. Because upstream resources carry
+ShareAlike, NonCommercial, or copyleft obligations, no single blanket license
+overrides upstream terms. Each component is licensed as follows:
+
+1. Original Author Code — MIT License
+   All original Python code in `src/jalab/` (excluding `src/jalab/sari.py`),
+   `scripts/`, and `analysis_20261017/` is licensed under the MIT License.
+   See `LICENSES/MIT.txt`.
+
+2. EASSE-Derived SARI Module — GPL-3.0-only
+   `src/jalab/sari.py` is adapted from EASSE (commit
+   6a4352ec299ed03fda8ee45445ca43d9c7673e89) and remains licensed under the
+   GNU General Public License v3.0 only (GPL-3.0-only).
+   See `LICENSES/EASSE-GPL-3.0.txt`.
+
+3. Original Documentation, Annotation Guidelines, and Non-Corpus Records — CC BY 4.0
+   Original documentation (`README.md`, `README.txt`, `DATA_SOURCES_AND_LICENSES.md`),
+   the Japanese expert rating rubric (`docs/expert-rating-rubric-ja.md`),
+   training configurations (`configs/`), selection manifests and numerical
+   features (`data/processed/p04/`, `runs/p04/selection/`,
+   `runs/p04/lengthmatch-selection/`), training receipts, aggregate metric
+   summaries, and visualization source tables/figures (excluding third-party
+   corpus text) are licensed under the Creative Commons Attribution 4.0
+   International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/.
+
+4. JADOS-Derived Text Records — CC BY-SA 4.0
+   Frozen JADOS outputs (`runs/p04/final/jados/`, validation outputs in
+   `runs/p04/formal/*/valid.jsonl`) and JADOS text fields within
+   `runs/p04/final-human/` and `paper/p04/journal-lre/` retain the upstream
+   JADOS Wikipedia v0.1.3 license: Creative Commons Attribution-ShareAlike 4.0
+   International (CC BY-SA 4.0). See `LICENSES/JADOS-CC-BY-SA-4.0.txt` and
+   `LICENSES/JADOS-README.md`.
+
+5. MATCHA-Derived Text Records — CC BY-NC-SA 4.0
+   Frozen MATCHA outputs (`runs/p04/final/matcha/`) and MATCHA text fields
+   within `runs/p04/final-human/` and `paper/p04/journal-lre/` retain the
+   upstream MATCHA license: Creative Commons Attribution-NonCommercial-ShareAlike
+   4.0 International (CC BY-NC-SA 4.0):
+   https://creativecommons.org/licenses/by-nc-sa/4.0/.
+   See `LICENSES/MATCHA-README.md`.
+
+Redistribution of the complete repository bundle must honor all component-level
+terms above, including the NonCommercial and ShareAlike requirements for
+MATCHA-derived files, ShareAlike for JADOS-derived files, and GPL-3.0-only for
+`src/jalab/sari.py`. See `DATA_SOURCES_AND_LICENSES.md` for full provenance,
+pinned revisions, and citations.
