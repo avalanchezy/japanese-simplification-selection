@@ -72,7 +72,7 @@ assessment contains four experts' independent ratings of 180 outputs: 720 rating
 records and 3,600 A-E numeric scores.
 
 Publication and licensing: publicly hosted at
-https://github.com/avalanchezy/japanese-simplification-selection (v1.0.0).
+https://github.com/avalanchezy/japanese-simplification-selection (v1.0.1).
 Original author code (excluding src/jalab/sari.py) is licensed under MIT;
 src/jalab/sari.py is GPL-3.0-only (EASSE-derived); original documentation, rubric,
 and non-corpus records are CC BY 4.0; JADOS-derived text records retain CC BY-SA 4.0;

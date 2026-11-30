@@ -3,6 +3,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{tgtermes,tgheros,CJKutf8,amsmath,amssymb,booktabs,tabularx,longtable,multirow,graphicx,xcolor,array,url,microtype}
+\usepackage[section]{placeins}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xurl}
 \renewcommand{\ttdefault}{lmtt}
@@ -38,7 +39,7 @@ The plain instruction is shared by all conditions:
 Its English gloss is: ``Rewrite the following Japanese in easy Japanese without changing the meaning. Output only the rewritten text. Original: [source text].'' No reference-derived controls are supplied at inference.
 
 \paragraph{Optimization and checkpoints.}
-The shared Qwen model revision is \path{989aa7980e4cf806f80c7}\allowbreak\texttt{fef2b1adb7bc71aa306}. LoRA adapts the attention and feed-forward projections with rank 8 and alpha 16, yielding 9,232,384 trainable parameters. The AdamW learning rate is $2\times10^{-4}$, gradient clipping is 1.0, gradient accumulation is one, and gradient checkpointing is enabled. Batch size is 16 and maximum prompt-plus-answer length is 1,024 tokens. No source/reference training row is excluded for exceeding this limit. Epochs are complete passes, including the final short batch. The prompt tokens are masked from the loss; the answer includes EOS. Development loss pools answer-token negative log-likelihood over all 542 validation rows, rather than averaging batch losses equally.
+The shared Qwen model revision is \path{989aa7980e4cf806f80c7}\allowbreak\texttt{fef2b1adb7bc71aa306}. LoRA adapts the attention and feed-forward projections with rank 8 and alpha 16, yielding 9,232,384 trainable parameters. The AdamW learning rate is $2\times10^{-4}$, gradient clipping is 1.0, gradient accumulation is one, and gradient checkpointing is enabled. Batch size is 16 and maximum prompt-plus-answer length is 1,024 tokens. No source/reference training row is excluded for exceeding this limit. Epochs are complete passes, including the final short batch. The prompt tokens are masked from the loss; the answer includes EOS. Development loss pools answer-token negative log-likelihood over all 542 validation rows, rather than averaging batch losses equally (Table~\ref{tab:nll}).
 
 \begin{table}[htbp]
 \centering
@@ -77,6 +78,11 @@ Joint half & 57.2376 & 36.3455 & 68.5639 & 66.8033 & 64.3759 & 0.7441\\
 \label{tab:dev}
 \end{table}
 
+\section{Output Diagnostics and Fixed Controls}
+\label{app:diagnostics}
+
+Table~\ref{tab:fixed} reports the fixed identity and copy-plus-politeness diagnostics. Copy + politeness changes only fixed sentence-ending patterns and serves as a reference baseline beyond minimal register changes. One MATCHA source begins with a full-width space removed by shared output stripping, so raw identity is 10,999/11,000 while normalized identity is 100\%. Table~\ref{tab:quartiles} reports output-length quartiles for all trained-system outputs.
+
 \begin{table}[htbp]
 \centering
 \small
@@ -91,6 +97,7 @@ MATCHA & Identity & 23.038 & 0.000 & 69.115 & 0.000 & 50.404 & 100.000\\
 \bottomrule
 \end{tabular}
 \caption{Fixed diagnostics use the same full denominators as trained systems. Identity has length ratio 1.000; Copy + politeness has 1.004 on JADOS and 1.002 on MATCHA. Neither generates an empty output.}
+\label{tab:fixed}
 \end{table}
 
 \begin{table}[htbp]
@@ -114,15 +121,6 @@ MATCHA & Full & 1.000 & 1.000 & 1.032\\
 \label{tab:quartiles}
 \end{table}
 
-\section{Output Diagnostics and Fixed Controls}
-\label{app:diagnostics}
-
-
-
-Copy + politeness changes only fixed sentence-ending patterns. It provides a fixed diagnostic for the improvement obtained beyond minimal register changes. One MATCHA source begins with a full-width space removed by shared output stripping, so raw identity is 10,999/11,000 while normalized identity is 100\%. Table~\ref{tab:quartiles} reports output-length quartiles for all trained-system outputs.
-
-
-
 \section{Human Rubric and Additional Diagnostics}
 \label{app:human}
 
@@ -130,7 +128,7 @@ Copy + politeness changes only fixed sentence-ending patterns. It provides a fix
 JADOS sampling uniformly selects 30 sorted article groups with \path{random.Random(20260925)}, then uniformly selects one sorted eligible source ID per article. MATCHA sampling selects 30 sorted normalized-source groups with \path{random.Random(20260926)}; within a group, the earliest numeric row ID is retained. Sampling uses source IDs, group IDs, and source text. It does not use system output, reference quality, or automatic scores.
 
 \paragraph{Rubric anchors.}
-A=2 denotes supported claims with preserved subject, relations, time, condition, negation, attribution, and certainty; A=1 denotes a limited meaning shift or unsupported addition; A=0 denotes a changed central assertion. B=2 retains the central explanation while allowing omission of noncentral details; B=1 loses an important supporting condition or relation; B=0 loses the central content. D=2 clearly reduces understanding burden through simpler words, reorganized modifiers, useful splitting, or removal of unnecessary complexity; D=1 gives a small or partial improvement; D=0 gives no substantive improvement or increases difficulty. C ranges from 1 (major content is difficult to follow) to 5 (easy to follow on a first reading). E ranges from 1 (severely broken language) to 5 (natural grammar and word combinations). The axes are scored separately to distinguish simplification, source support, and content sufficiency.
+A = 2 denotes supported claims with preserved subject, relations, time, condition, negation, attribution, and certainty; A = 1 denotes a limited meaning shift or unsupported addition; A = 0 denotes a changed central assertion. B = 2 retains the central explanation while allowing omission of noncentral details; B = 1 loses an important supporting condition or relation; B = 0 loses the central content. D = 2 clearly reduces understanding burden through simpler words, reorganized modifiers, useful splitting, or removal of unnecessary complexity; D = 1 gives a small or partial improvement; D = 0 gives no substantive improvement or increases difficulty. C ranges from 1 (major content is difficult to follow) to 5 (easy to follow on a first reading). E ranges from 1 (severely broken language) to 5 (natural grammar and word combinations). The axes are scored separately to distinguish simplification, source support, and content sufficiency. Tables~\ref{tab:per-expert}, \ref{tab:rating-distributions}, and~\ref{tab:agreement} report per-expert paired differences, pooled rating counts, and pairwise inter-rater agreement.
 
 \begin{table}[htbp]
 \centering
@@ -191,10 +189,6 @@ Expert pair & A exact / $\kappa$ & B exact / $\kappa$ & C exact / $\kappa$ & D e
 \label{tab:agreement}
 \end{table}
 
-
-
-
-
 \paragraph{Changed-output diagnostic.}
 Against Matched, Joint changes 17/30 JADOS outputs and 12/30 MATCHA outputs. The changed-output D means are +0.412 and +0.292, with source-group win/tie/loss counts 13/1/3 and 5/7/0. The B means are 0.000 and +0.042, with counts 3/6/8 and 2/7/3. Against Full, 21/30 JADOS and 13/30 MATCHA outputs change. Their D means are +0.810 and +0.481; B means are $-$0.262 and $-$0.038. All 30 source groups stay in each domain's main estimate and interval; the changed-output subset localizes the observed text changes.
 
@@ -216,8 +210,7 @@ The four seed-42 configurations are \path{configs/p04-sft-s42.json}, \path{confi
 \paragraph{Expert records.}
 The four-expert synthesis is retained in \path{runs/p04/final-human/four-expert-20260926/summary.json}. Its raw independent rating inputs are \path{runs/p04/final-human/expert-confirmed-20260926/normalized-records.jsonl} and \path{runs/p04/final-human/additional-v2-20260926/normalized-additional-records.jsonl}. Source IDs, blinded output IDs, and method mapping allow the rated texts to be linked to the frozen predictions. The source-only sampling manifest and anonymous evaluator codes are preserved with the assessment package.
 
-
-
-Online Resource 1, publicly hosted at \url{https://github.com/avalanchezy/japanese-simplification-selection}, provides the implementation, source retrieval and preprocessing scripts, seed-42 configurations, selection manifests and features, frozen predictions, Japanese expert rating rubric (\path{docs/expert-rating-rubric-ja.md}), anonymized expert assessments, sampling records, and analysis code. It also includes the full example texts, source identifiers, references, and expert scores.
+\paragraph{Repository and reproducibility package.}
+The implementation, source retrieval and preprocessing scripts, seed-42 configurations, selection manifests and features, frozen predictions, Japanese expert rating rubric (\path{docs/expert-rating-rubric-ja.md}), anonymized expert assessments, sampling records, qualitative case details, and analysis scripts (Online Resource~1) are publicly available at \url{https://github.com/avalanchezy/japanese-simplification-selection} (release \texttt{v1.0.1}).
 
 \end{document}

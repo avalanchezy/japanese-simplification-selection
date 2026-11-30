@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "japan-research-lab"
-version = "1.0.0"
+version = "1.0.1"
 description = "Controlled training-data selection and cross-domain evaluation for Japanese text simplification"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24"]

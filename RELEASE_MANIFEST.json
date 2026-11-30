@@ -1,6 +1,6 @@
 {
   "title": "Data-Efficient Japanese Simplification: Controlled Selection and Cross-Domain Evaluation — Online Resource 1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository_url": "https://github.com/avalanchezy/japanese-simplification-selection",
   "prepared_date": "2026-11-30",
   "training_seed": 42,
@@ -32,38 +32,38 @@
     },
     {
       "path": "analysis_20261017/build_visualizations.py",
-      "bytes": 8595,
-      "sha256": "9517c73630d2409ee0735fec3a4520c66f0a517987a5e16fba12ce82038d6a96"
+      "bytes": 12210,
+      "sha256": "57f1b473203864e61bccd1b54893e8c9bdb468f7aee45fd8ad2ec6758705652b"
     },
     {
       "path": "analysis_20261017/expert-distributions.pdf",
-      "bytes": 44287,
-      "sha256": "d125f767d37a7034d93891dcb859e70459251269f51c96a898f46f06a072db54"
+      "bytes": 46345,
+      "sha256": "8ecf0739d036b694066280cfdbc309a278a4f2d205b4927d761ad1615176a401"
     },
     {
       "path": "analysis_20261017/expert-distributions.png",
-      "bytes": 134638,
-      "sha256": "60faa772bdef144e13c26fbfbebc8838e787a6fd8a12e43e1df818af49183c8a"
+      "bytes": 170701,
+      "sha256": "0b5eff3fe0a32abb75ba627ea5fe8c17f20a417338b289abcc4e308ef8f175d3"
     },
     {
       "path": "analysis_20261017/expert-distributions.svg",
-      "bytes": 38168,
-      "sha256": "f8acf1bc41f6f02adbd5fdb0db2cb47b3080e0f4f865f8ddf79a90fab1dcda9e"
+      "bytes": 37252,
+      "sha256": "f5cf1fd35b005dc07aaf3ffe051a325031e83c2fe1cbef1d9bcf641da33ab211"
     },
     {
       "path": "analysis_20261017/output-distributions.pdf",
-      "bytes": 82877,
-      "sha256": "1d807775a966ea95fd54ed9e8aad02ff0ff6d816759963eb54fe8240fd0e02d0"
+      "bytes": 86883,
+      "sha256": "c8f28c810e70622c0205bc472f7cc00c491b9b31ac69aa44443e85c1c31999e7"
     },
     {
       "path": "analysis_20261017/output-distributions.png",
-      "bytes": 217672,
-      "sha256": "d715d8cc7cc30d2bdb33aa025348ba2a784ffa46b27e8d8102a14496d5d2d492"
+      "bytes": 245383,
+      "sha256": "bebc51e3dabd3da9c884222d15fcd6de2995685d119ed121117664c974ad61ce"
     },
     {
       "path": "analysis_20261017/output-distributions.svg",
-      "bytes": 173813,
-      "sha256": "515ca93a69ba290125f78e691428e1089b6d60c1005d0719e6e149efcdbe4b9a"
+      "bytes": 161974,
+      "sha256": "1482f01e57a10dfca8183c7f8262b3b4864abf502fa723eb84680225f8fdb475"
     },
     {
       "path": "analysis_20261017/README.txt",
@@ -82,18 +82,18 @@
     },
     {
       "path": "analysis_20261017/selection-distributions.pdf",
-      "bytes": 153691,
-      "sha256": "bca8f00c628ac1ade5a2ea690f78102e942a0c1f28bc162b442b580e0c8a0b0d"
+      "bytes": 148864,
+      "sha256": "076565c6e7ac605778b15446763bd9605d66fc55b1415d010a507336ba22a075"
     },
     {
       "path": "analysis_20261017/selection-distributions.png",
-      "bytes": 195850,
-      "sha256": "0406a4e2de099a2dbd26fde9a8bf5e40ef3957a677805e51d38022092c1b26c6"
+      "bytes": 222837,
+      "sha256": "f29505890957c72b9359b72059d7fb2616f7cb64096ee7024ce76d50d2b1da52"
     },
     {
       "path": "analysis_20261017/selection-distributions.svg",
-      "bytes": 415747,
-      "sha256": "ace73361d62057d24d097b5bdbb870cf334387943f2866eefe6aae4ebabb4a93"
+      "bytes": 385380,
+      "sha256": "544ed27b56cb6b24e1a852ca8997ea455add9de6ec9300675af66a46282a3f15"
     },
     {
       "path": "analysis_20261017/source-data/expert-rating-distributions.csv",
@@ -117,13 +117,13 @@
     },
     {
       "path": "analysis_20261017/supplementary-analysis.pdf",
-      "bytes": 219521,
-      "sha256": "b646f33a900176d32747ec330931f6d53098134f6600d3ee6e519f0fbe0bab8c"
+      "bytes": 220480,
+      "sha256": "a3c7f283e7314bfcd6aa1103383608fb8e21a6f50b79e1664bda36c3ee34b9f4"
     },
     {
       "path": "analysis_20261017/supplementary-analysis.tex",
-      "bytes": 15687,
-      "sha256": "ee8a36aa6e266355cba7cdd990617a36457fdbe9fc1b8bacd16a0b729c815b3e"
+      "bytes": 15798,
+      "sha256": "a401a3a39893fe1db2e1e032c27c5e9071694bca8383e4f261be476c7e796dca"
     },
     {
       "path": "analysis_20261017/visualization-summary.json",
@@ -132,8 +132,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1499,
-      "sha256": "6d7e34e363bc60fb46091cdddd8c7e9c36a14f60bd03ae93f6b8193d36321be2"
+      "bytes": 1525,
+      "sha256": "5e4c83e99f98716ac49f3e0fb3416dd15827231839c674f7b815b7489411afdd"
     },
     {
       "path": "configs/p04-selection-joint-s42.json",
@@ -237,18 +237,18 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 725,
-      "sha256": "cbf3031ff6a3459cb1cfd30984ead93eb5d58b9ff715dbe1eea51d6e7c19701f"
+      "bytes": 751,
+      "sha256": "4cecac8dee0f172a3951845969f7e29fec860d2c68626ee35f186c6e7bdfd595"
     },
     {
       "path": "README.md",
-      "bytes": 8372,
-      "sha256": "dfb55a83495e86204c25b0580eb665dfa6ea6953a4552477419da9105da72bde"
+      "bytes": 8520,
+      "sha256": "d6db6a4a08aaaa3566c2c49c5f432f768c0e9cf53d6f3d88555d86bfa1f1c25a"
     },
     {
       "path": "README.txt",
-      "bytes": 4849,
-      "sha256": "0a73ea14528b407a324f911000d2f5f359180539a86ac3bdb2d6c56947fc9f4e"
+      "bytes": 4929,
+      "sha256": "7e904d8bad4b0c8d205d163b2f30b8e7748a7bb454c481ed1e812030367f3c93"
     },
     {
       "path": "runs/p04/final/evaluation/summary.json",
@@ -677,8 +677,8 @@
     },
     {
       "path": "src/jalab/__init__.py",
-      "bytes": 74,
-      "sha256": "106579b5680e11a4d6830bf1da22c83a59c01d3fb60c0bbbf6b189e076aa9e93"
+      "bytes": 77,
+      "sha256": "a82621363d22978421604abfbd9ea229f0d565ea96203d41c4542494589b8a06"
     },
     {
       "path": "src/jalab/candidates.py",

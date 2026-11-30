@@ -140,7 +140,7 @@ See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
   author       = {Tang, Huiqin and Zhu, Yi},
   title        = {Data-Efficient Japanese Simplification: Controlled Selection and Cross-Domain Evaluation --- Code, Evaluation Data, and Expert Assessments},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.0.1},
   publisher    = {GitHub},
   howpublished = {Repository},
   url          = {https://github.com/avalanchezy/japanese-simplification-selection}
